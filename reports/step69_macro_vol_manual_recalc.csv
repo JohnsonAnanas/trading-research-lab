@@ -1,0 +1,17 @@
+feature_id,manual_value,step68_value,delta,tolerance,status,non_pit,limited_history,reference_date,source_provider,source_snapshot_id
+dgs10_level,4.55,4.55,0.0,1e-06,WARN,True,False,2026-06-05,fred,snap_fred_dgs10_a384a3bb1e15
+dgs2_level,4.17,4.17,0.0,1e-06,WARN,True,False,2026-06-05,fred,snap_fred_dgs2_8db9cfcd1427
+sofr_level,3.63,3.63,0.0,1e-06,WARN,True,False,2026-06-05,fred,snap_fred_sofr_34593d5e7bb2
+yield_curve_10y_2y,0.38,0.38,1.1102230246251565e-16,1e-06,WARN,True,False,2026-06-05,fred,snap_fred_dgs10_a384a3bb1e15+snap_fred_dgs2_8db9cfcd1427
+dgs10_change_20d,0.14,0.14,3.3306690738754696e-16,1e-06,WARN,True,False,2026-06-05,fred,snap_fred_dgs10_a384a3bb1e15
+vix_level,18.92,18.92,0.0,1e-06,WARN,True,False,2026-06-08,cboe,snap_cboe_vix_0797b8da2ecf
+vix_change_20d,0.54,0.54,2.6645352591003757e-15,1e-06,WARN,True,False,2026-06-08,cboe,snap_cboe_vix_0797b8da2ecf
+vix_term_structure_slope,0.09883721,0.098837,2.0930232554061678e-07,1e-06,WARN,True,False,2026-06-08,cboe,snap_cboe_vix_0797b8da2ecf+snap_cboe_vix3m_7bd293823566
+net_liquidity_walcl_rrp_tga,5833720.0,5833720.0,0.0,0.01,PASS,False,False,2026-06-03,alfred,snap_alfred_walcl_d07ea6ae3b14+snap_alfred_rrpontsyd_0dff115c03c3+snap_alfred_wtregen_e965234b0d6f
+net_liquidity_change_4w,3609.0,3609.0,0.0,0.01,PASS,False,False,2026-06-03,alfred,snap_alfred_walcl_d07ea6ae3b14+snap_alfred_rrpontsyd_0dff115c03c3+snap_alfred_wtregen_e965234b0d6f
+financial_conditions_nfci,-0.494,-0.494,0.0,1e-06,PASS,False,False,2026-05-29,alfred,snap_alfred_nfci_c380d1711579
+breakeven_5y,2.47,2.47,0.0,1e-06,PASS,False,False,2026-06-08,alfred,snap_alfred_t5yie_f101a10d5b5f
+breakeven_5y_change_63d,-0.06,-0.06,3.885780586188048e-16,1e-06,PASS,False,False,2026-06-08,alfred,snap_alfred_t5yie_f101a10d5b5f
+hy_oas_level,2.76,2.76,0.0,1e-06,WARN,False,True,2026-06-05,alfred,snap_alfred_bamlh0a0hym2_fe8f5bff682b
+hy_oas_change_20d,-0.03,-0.03,2.498001805406602e-16,1e-06,WARN,False,True,2026-06-05,alfred,snap_alfred_bamlh0a0hym2_fe8f5bff682b
+ig_oas_change_20d,-0.04,-0.04,3.469446951953614e-17,1e-06,WARN,False,True,2026-06-05,alfred,snap_alfred_bamlc0a0cm_82a21210b50f

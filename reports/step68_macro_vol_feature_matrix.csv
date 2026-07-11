@@ -1,0 +1,17 @@
+feature_id,value,value_type,reference_date,known_at,source_provider,point_in_time_caveat,limited_history,source_snapshot_id
+dgs10_level,4.55,float,2026-06-05,2026-06-09T11:41:25.036124+00:00,fred,True,False,snap_fred_dgs10_a384a3bb1e15
+dgs2_level,4.17,float,2026-06-05,2026-06-09T11:41:25.263609+00:00,fred,True,False,snap_fred_dgs2_8db9cfcd1427
+dgs10_change_20d,0.14,float,2026-06-05,2026-06-09T11:41:25.036124+00:00,fred,True,False,snap_fred_dgs10_a384a3bb1e15
+sofr_level,3.63,float,2026-06-05,2026-06-09T11:41:25.407298+00:00,fred,True,False,snap_fred_sofr_34593d5e7bb2
+yield_curve_10y_2y,0.38,float,2026-06-05,2026-06-09T11:41:25.263609+00:00,fred,True,False,snap_fred_dgs10_a384a3bb1e15+snap_fred_dgs2_8db9cfcd1427
+vix_level,18.92,float,2026-06-08,2026-06-09T12:52:23.607666+00:00,cboe,True,False,snap_cboe_vix_0797b8da2ecf
+vix_change_20d,0.54,float,2026-06-08,2026-06-09T12:52:23.607666+00:00,cboe,True,False,snap_cboe_vix_0797b8da2ecf
+vix_term_structure_slope,0.098837,float,2026-06-08,2026-06-09T12:52:24.166679+00:00,cboe,True,False,snap_cboe_vix_0797b8da2ecf+snap_cboe_vix3m_7bd293823566
+net_liquidity_walcl_rrp_tga,5833720.0,float,2026-06-03,2026-06-04T00:00:00+00:00,alfred,False,False,snap_alfred_walcl_d07ea6ae3b14+snap_alfred_rrpontsyd_0dff115c03c3+snap_alfred_wtregen_e965234b0d6f
+net_liquidity_change_4w,3609.0,float,2026-06-03,2026-06-04T00:00:00+00:00,alfred,False,False,snap_alfred_walcl_d07ea6ae3b14+snap_alfred_rrpontsyd_0dff115c03c3+snap_alfred_wtregen_e965234b0d6f
+financial_conditions_nfci,-0.494,float,2026-05-29,2026-06-03T00:00:00+00:00,alfred,False,False,snap_alfred_nfci_c380d1711579
+breakeven_5y,2.47,float,2026-06-08,2026-06-08T00:00:00+00:00,alfred,False,False,snap_alfred_t5yie_f101a10d5b5f
+breakeven_5y_change_63d,-0.06,float,2026-06-08,2026-06-08T00:00:00+00:00,alfred,False,False,snap_alfred_t5yie_f101a10d5b5f
+hy_oas_level,2.76,float,2026-06-05,2026-06-05T00:00:00+00:00,alfred,False,True,snap_alfred_bamlh0a0hym2_fe8f5bff682b
+hy_oas_change_20d,-0.03,float,2026-06-05,2026-06-05T00:00:00+00:00,alfred,False,True,snap_alfred_bamlh0a0hym2_fe8f5bff682b
+ig_oas_change_20d,-0.04,float,2026-06-05,2026-06-05T00:00:00+00:00,alfred,False,True,snap_alfred_bamlc0a0cm_82a21210b50f

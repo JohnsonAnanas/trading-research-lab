@@ -1,0 +1,72 @@
+{
+  "overall_status": "WARN",
+  "n_series": 3,
+  "n_pass": 0,
+  "n_warn": 3,
+  "n_fail": 0,
+  "series": [
+    {
+      "series_id": "DGS10",
+      "provider": "fred",
+      "row_count": 1608,
+      "min_date": "2020-01-02",
+      "max_date": "2026-06-05",
+      "duplicate_key_count": 0,
+      "missing_value_count": 0,
+      "approx_weekday_gap_count": 69,
+      "freshness_lag_days": 4,
+      "is_vintage": false,
+      "known_at_policy": "fred_latest_known_at_release_mvp_non_pit",
+      "content_hash_present": true,
+      "status": "WARN",
+      "failures": [],
+      "warnings": [
+        "69 approx weekday gaps (holidays not modelled)",
+        "non-PIT known_at policy (fred_latest_known_at_release_mvp_non_pit)"
+      ]
+    },
+    {
+      "series_id": "DGS2",
+      "provider": "fred",
+      "row_count": 1608,
+      "min_date": "2020-01-02",
+      "max_date": "2026-06-05",
+      "duplicate_key_count": 0,
+      "missing_value_count": 0,
+      "approx_weekday_gap_count": 69,
+      "freshness_lag_days": 4,
+      "is_vintage": false,
+      "known_at_policy": "fred_latest_known_at_release_mvp_non_pit",
+      "content_hash_present": true,
+      "status": "WARN",
+      "failures": [],
+      "warnings": [
+        "69 approx weekday gaps (holidays not modelled)",
+        "non-PIT known_at policy (fred_latest_known_at_release_mvp_non_pit)"
+      ]
+    },
+    {
+      "series_id": "SOFR",
+      "provider": "fred",
+      "row_count": 1605,
+      "min_date": "2020-01-02",
+      "max_date": "2026-06-05",
+      "duplicate_key_count": 0,
+      "missing_value_count": 0,
+      "approx_weekday_gap_count": 72,
+      "freshness_lag_days": 4,
+      "is_vintage": false,
+      "known_at_policy": "fred_latest_known_at_release_mvp_non_pit",
+      "content_hash_present": true,
+      "status": "WARN",
+      "failures": [],
+      "warnings": [
+        "72 approx weekday gaps (holidays not modelled)",
+        "non-PIT known_at policy (fred_latest_known_at_release_mvp_non_pit)"
+      ]
+    }
+  ],
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "is_trade_signal": false
+}

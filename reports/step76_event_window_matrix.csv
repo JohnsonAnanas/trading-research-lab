@@ -1,0 +1,7 @@
+event,start,end,n_days,dominant_regime,top_regimes,expected,unknown_share,status
+covid_crash_2020,2020-02-19,2020-03-23,24,volatility_shock,volatility_shock|sideways_choppy,volatility_shock|deleveraging|credit_stress|liquidity_stress,0.0,plausible
+recovery_2020_2021,2020-04-01,2021-12-31,443,inflation_commodity,inflation_commodity|sideways_choppy|broadening_cyclical,recovery|growth_risk_on|bubble_euphoria|broadening_cyclical,0.0,review
+inflation_rates_shock_2022,2022-01-01,2022-10-31,209,sideways_choppy,sideways_choppy|recession|inflation_commodity,rates_stress|inflation_commodity|deleveraging|credit_stress,0.0,review
+banking_stress_2023,2023-03-08,2023-03-31,18,sideways_choppy,sideways_choppy|recession,credit_stress|volatility_shock|liquidity_stress,0.0,review
+ai_growth_leadership_2023_2024,2023-06-01,2024-12-31,399,sideways_choppy,sideways_choppy|growth_risk_on|broadening_cyclical,growth_risk_on|bubble_euphoria|broadening_cyclical,0.0,plausible
+recent_2025_2026,2025-01-01,2026-06-08,358,sideways_choppy,sideways_choppy|inflation_commodity|broadening_cyclical,,0.0,open_no_expectation

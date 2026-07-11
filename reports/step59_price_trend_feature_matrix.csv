@@ -1,0 +1,5 @@
+feature_id,symbol,asof_date,value,value_type,source_snapshot_id,known_at,known_at_policy,is_trade_signal,caveat
+spy_return_63d,SPY,2026-06-09,0.08605014,float,snap_tiingo_83374d3e57bc1995,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,False,non-PIT MVP: known_at=fetch_time
+spy_price_above_sma200,SPY,2026-06-09,True,bool,snap_tiingo_83374d3e57bc1995,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,False,non-PIT MVP: known_at=fetch_time
+qqq_return_63d,QQQ,2026-06-09,0.16399786,float,snap_tiingo_5a05ed8456be2d61,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,False,non-PIT MVP: known_at=fetch_time
+qqq_price_above_sma200,QQQ,2026-06-09,True,bool,snap_tiingo_5a05ed8456be2d61,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,False,non-PIT MVP: known_at=fetch_time

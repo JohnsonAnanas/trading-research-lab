@@ -1,0 +1,275 @@
+{
+  "prioritization": [
+    {
+      "hyp_id": "H01",
+      "category": "regime_transition",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 4.33,
+      "max_overlap": 0.25
+    },
+    {
+      "hyp_id": "H02",
+      "category": "regime_transition",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 3.53,
+      "max_overlap": 0.5
+    },
+    {
+      "hyp_id": "H03",
+      "category": "regime_transition",
+      "tier": "WATCH",
+      "justification": "covered but OAS history too short (2023+) to validate now",
+      "flags": [
+        "short_history_only"
+      ],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": null,
+      "max_overlap": 0.2
+    },
+    {
+      "hyp_id": "H04",
+      "category": "regime_persistence",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 19.93,
+      "max_overlap": 0.333
+    },
+    {
+      "hyp_id": "H05",
+      "category": "regime_persistence",
+      "tier": "WATCH",
+      "justification": "shares feature footprint with another hypothesis; must be differentiated",
+      "flags": [
+        "not_distinct"
+      ],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 4.33,
+      "max_overlap": 1.0
+    },
+    {
+      "hyp_id": "H06",
+      "category": "cross_asset_confirmation",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 4.33,
+      "max_overlap": 0.333
+    },
+    {
+      "hyp_id": "H07",
+      "category": "cross_asset_confirmation",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 18.44,
+      "max_overlap": 0.25
+    },
+    {
+      "hyp_id": "H08",
+      "category": "cross_asset_confirmation",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 7.12,
+      "max_overlap": 0.333
+    },
+    {
+      "hyp_id": "H09",
+      "category": "breadth_rotation",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 19.93,
+      "max_overlap": 0.667
+    },
+    {
+      "hyp_id": "H10",
+      "category": "breadth_rotation",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 13.49,
+      "max_overlap": 0.333
+    },
+    {
+      "hyp_id": "H11",
+      "category": "breadth_rotation",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": null,
+      "max_overlap": 0.5
+    },
+    {
+      "hyp_id": "H12",
+      "category": "credit_stress_proxy",
+      "tier": "WATCH",
+      "justification": "covered but OAS history too short (2023+) to validate now",
+      "flags": [
+        "short_history_only"
+      ],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": null,
+      "max_overlap": 0.333
+    },
+    {
+      "hyp_id": "H13",
+      "category": "credit_stress_proxy",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [
+        "non_pit_core"
+      ],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": null,
+      "max_overlap": 0.0
+    },
+    {
+      "hyp_id": "H14",
+      "category": "credit_stress_proxy",
+      "tier": "KILL",
+      "justification": "conceptual: tautology_risk",
+      "flags": [
+        "tautology_risk"
+      ],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 4.33,
+      "max_overlap": 0.333
+    },
+    {
+      "hyp_id": "H15",
+      "category": "volatility_compression_expansion",
+      "tier": "WATCH",
+      "justification": "shares feature footprint with another hypothesis; must be differentiated",
+      "flags": [
+        "not_distinct"
+      ],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 4.33,
+      "max_overlap": 1.0
+    },
+    {
+      "hyp_id": "H16",
+      "category": "volatility_compression_expansion",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 1.67,
+      "max_overlap": 0.5
+    },
+    {
+      "hyp_id": "H17",
+      "category": "reflation_sequence",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 3.53,
+      "max_overlap": 0.5
+    },
+    {
+      "hyp_id": "H18",
+      "category": "reflation_sequence",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 3.53,
+      "max_overlap": 0.5
+    },
+    {
+      "hyp_id": "H19",
+      "category": "crowding_bubble_precursor",
+      "tier": "NEEDS_DATA",
+      "justification": "blocked: too_rare_to_validate",
+      "flags": [
+        "too_rare_to_validate"
+      ],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 0.12,
+      "max_overlap": 0.25
+    },
+    {
+      "hyp_id": "H20",
+      "category": "crowding_bubble_precursor",
+      "tier": "NEEDS_DATA",
+      "justification": "blocked: paid_data_required, too_rare_to_validate",
+      "flags": [
+        "paid_data_required",
+        "too_rare_to_validate"
+      ],
+      "feature_coverage": 0.667,
+      "rarest_regime_pct": 0.12,
+      "max_overlap": 0.667
+    }
+  ],
+  "top5": [
+    {
+      "hyp_id": "H13",
+      "category": "credit_stress_proxy",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [
+        "non_pit_core"
+      ],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": null,
+      "max_overlap": 0.0
+    },
+    {
+      "hyp_id": "H11",
+      "category": "breadth_rotation",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": null,
+      "max_overlap": 0.5
+    },
+    {
+      "hyp_id": "H04",
+      "category": "regime_persistence",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 19.93,
+      "max_overlap": 0.333
+    },
+    {
+      "hyp_id": "H09",
+      "category": "breadth_rotation",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 19.93,
+      "max_overlap": 0.667
+    },
+    {
+      "hyp_id": "H07",
+      "category": "cross_asset_confirmation",
+      "tier": "RESEARCH_READY",
+      "justification": "fully covered, stable, adequately frequent, distinct",
+      "flags": [],
+      "feature_coverage": 1.0,
+      "rarest_regime_pct": 18.44,
+      "max_overlap": 0.25
+    }
+  ]
+}

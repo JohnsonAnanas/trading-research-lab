@@ -1,0 +1,21 @@
+hyp_id,category,tier,feature_coverage,rarest_regime_pct,max_overlap,justification,flags
+H01,regime_transition,RESEARCH_READY,1.0,4.33,0.25,"fully covered, stable, adequately frequent, distinct",
+H02,regime_transition,RESEARCH_READY,1.0,3.53,0.5,"fully covered, stable, adequately frequent, distinct",
+H03,regime_transition,WATCH,1.0,,0.2,covered but OAS history too short (2023+) to validate now,short_history_only
+H04,regime_persistence,RESEARCH_READY,1.0,19.93,0.333,"fully covered, stable, adequately frequent, distinct",
+H05,regime_persistence,WATCH,1.0,4.33,1.0,shares feature footprint with another hypothesis; must be differentiated,not_distinct
+H06,cross_asset_confirmation,RESEARCH_READY,1.0,4.33,0.333,"fully covered, stable, adequately frequent, distinct",
+H07,cross_asset_confirmation,RESEARCH_READY,1.0,18.44,0.25,"fully covered, stable, adequately frequent, distinct",
+H08,cross_asset_confirmation,RESEARCH_READY,1.0,7.12,0.333,"fully covered, stable, adequately frequent, distinct",
+H09,breadth_rotation,RESEARCH_READY,1.0,19.93,0.667,"fully covered, stable, adequately frequent, distinct",
+H10,breadth_rotation,RESEARCH_READY,1.0,13.49,0.333,"fully covered, stable, adequately frequent, distinct",
+H11,breadth_rotation,RESEARCH_READY,1.0,,0.5,"fully covered, stable, adequately frequent, distinct",
+H12,credit_stress_proxy,WATCH,1.0,,0.333,covered but OAS history too short (2023+) to validate now,short_history_only
+H13,credit_stress_proxy,RESEARCH_READY,1.0,,0.0,"fully covered, stable, adequately frequent, distinct",non_pit_core
+H14,credit_stress_proxy,KILL,1.0,4.33,0.333,conceptual: tautology_risk,tautology_risk
+H15,volatility_compression_expansion,WATCH,1.0,4.33,1.0,shares feature footprint with another hypothesis; must be differentiated,not_distinct
+H16,volatility_compression_expansion,RESEARCH_READY,1.0,1.67,0.5,"fully covered, stable, adequately frequent, distinct",
+H17,reflation_sequence,RESEARCH_READY,1.0,3.53,0.5,"fully covered, stable, adequately frequent, distinct",
+H18,reflation_sequence,RESEARCH_READY,1.0,3.53,0.5,"fully covered, stable, adequately frequent, distinct",
+H19,crowding_bubble_precursor,NEEDS_DATA,1.0,0.12,0.25,blocked: too_rare_to_validate,too_rare_to_validate
+H20,crowding_bubble_precursor,NEEDS_DATA,0.667,0.12,0.667,"blocked: paid_data_required, too_rare_to_validate",paid_data_required|too_rare_to_validate

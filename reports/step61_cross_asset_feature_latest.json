@@ -1,0 +1,187 @@
+{
+  "step": "61",
+  "manifest_path": "reports/step57_first_tiingo_fetch_manifest.json",
+  "audit_path": "reports/step58_data_quality_audit.json",
+  "asof_date": "2026-06-09",
+  "reference_bar_date": "2026-06-08",
+  "symbols": [
+    "SPY",
+    "QQQ",
+    "RSP",
+    "HYG",
+    "TLT",
+    "SHY",
+    "DBC"
+  ],
+  "feature_ids": [
+    "spy_return_63d",
+    "qqq_return_63d",
+    "rsp_return_63d",
+    "hyg_return_63d",
+    "tlt_return_63d",
+    "shy_return_63d",
+    "dbc_return_63d",
+    "qqq_spy_relative_63d",
+    "rsp_spy_relative_63d",
+    "hyg_tlt_relative_63d",
+    "shy_spy_relative_63d",
+    "commodity_return_63d",
+    "spy_price_above_sma200",
+    "qqq_price_above_sma200"
+  ],
+  "n_feature_values": 14,
+  "latest": {
+    "spy_return_63d": {
+      "value": 0.08605014,
+      "value_type": "float",
+      "family": "price_trend",
+      "supporting": false,
+      "source_symbols": [
+        "SPY"
+      ],
+      "source_snapshot_id": "snap_tiingo_83374d3e57bc1995"
+    },
+    "qqq_return_63d": {
+      "value": 0.16399786,
+      "value_type": "float",
+      "family": "price_trend",
+      "supporting": false,
+      "source_symbols": [
+        "QQQ"
+      ],
+      "source_snapshot_id": "snap_tiingo_5a05ed8456be2d61"
+    },
+    "rsp_return_63d": {
+      "value": 0.04381484,
+      "value_type": "float",
+      "family": "price_trend",
+      "supporting": true,
+      "source_symbols": [
+        "RSP"
+      ],
+      "source_snapshot_id": "snap_tiingo_5c56a83f2e285296"
+    },
+    "hyg_return_63d": {
+      "value": -0.00788934,
+      "value_type": "float",
+      "family": "price_trend",
+      "supporting": true,
+      "source_symbols": [
+        "HYG"
+      ],
+      "source_snapshot_id": "snap_tiingo_792fa6a3439a0376"
+    },
+    "tlt_return_63d": {
+      "value": -0.05304666,
+      "value_type": "float",
+      "family": "price_trend",
+      "supporting": true,
+      "source_symbols": [
+        "TLT"
+      ],
+      "source_snapshot_id": "snap_tiingo_266f9adeec19a560"
+    },
+    "shy_return_63d": {
+      "value": -0.01056669,
+      "value_type": "float",
+      "family": "price_trend",
+      "supporting": true,
+      "source_symbols": [
+        "SHY"
+      ],
+      "source_snapshot_id": "snap_tiingo_49c05daa3c299c0f"
+    },
+    "dbc_return_63d": {
+      "value": 0.08236414,
+      "value_type": "float",
+      "family": "price_trend",
+      "supporting": true,
+      "source_symbols": [
+        "DBC"
+      ],
+      "source_snapshot_id": "snap_tiingo_1b25c42eac428f40"
+    },
+    "qqq_spy_relative_63d": {
+      "value": 0.07794772,
+      "value_type": "float",
+      "family": "leadership",
+      "supporting": false,
+      "source_symbols": [
+        "QQQ",
+        "SPY"
+      ],
+      "source_snapshot_id": "snap_tiingo_5a05ed8456be2d61+snap_tiingo_83374d3e57bc1995"
+    },
+    "rsp_spy_relative_63d": {
+      "value": -0.04223529,
+      "value_type": "float",
+      "family": "breadth",
+      "supporting": false,
+      "source_symbols": [
+        "RSP",
+        "SPY"
+      ],
+      "source_snapshot_id": "snap_tiingo_5c56a83f2e285296+snap_tiingo_83374d3e57bc1995"
+    },
+    "hyg_tlt_relative_63d": {
+      "value": 0.04515732,
+      "value_type": "float",
+      "family": "risk_appetite",
+      "supporting": false,
+      "source_symbols": [
+        "HYG",
+        "TLT"
+      ],
+      "source_snapshot_id": "snap_tiingo_792fa6a3439a0376+snap_tiingo_266f9adeec19a560"
+    },
+    "shy_spy_relative_63d": {
+      "value": -0.09661682,
+      "value_type": "float",
+      "family": "risk_appetite",
+      "supporting": false,
+      "source_symbols": [
+        "SHY",
+        "SPY"
+      ],
+      "source_snapshot_id": "snap_tiingo_49c05daa3c299c0f+snap_tiingo_83374d3e57bc1995"
+    },
+    "commodity_return_63d": {
+      "value": 0.08236414,
+      "value_type": "float",
+      "family": "inflation",
+      "supporting": false,
+      "source_symbols": [
+        "DBC"
+      ],
+      "source_snapshot_id": "snap_tiingo_1b25c42eac428f40"
+    },
+    "spy_price_above_sma200": {
+      "value": true,
+      "value_type": "bool",
+      "family": "price_trend",
+      "supporting": false,
+      "source_symbols": [
+        "SPY"
+      ],
+      "source_snapshot_id": "snap_tiingo_83374d3e57bc1995"
+    },
+    "qqq_price_above_sma200": {
+      "value": true,
+      "value_type": "bool",
+      "family": "price_trend",
+      "supporting": false,
+      "source_symbols": [
+        "QQQ"
+      ],
+      "source_snapshot_id": "snap_tiingo_5a05ed8456be2d61"
+    }
+  },
+  "known_at_policy": "fetch_time_as_known_at_mvp_non_pit",
+  "point_in_time_caveat": true,
+  "source_is_non_pit_mvp": true,
+  "is_trade_signal": false,
+  "uses_regime_classification": false,
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "feature_artifact_path": "data\\lake\\features\\cross_asset\\step61_cross_asset_features.jsonl"
+}

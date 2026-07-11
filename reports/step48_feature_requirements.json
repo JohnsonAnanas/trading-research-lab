@@ -1,0 +1,70 @@
+{
+  "step": "48",
+  "title": "Feature Store v0 + Market Regime Data Requirements",
+  "n_feature_definitions": 28,
+  "n_feature_families": 10,
+  "feature_families_covered": [
+    "breadth",
+    "credit",
+    "data_quality",
+    "inflation",
+    "leadership",
+    "liquidity",
+    "price_trend",
+    "rates",
+    "risk_appetite",
+    "volatility"
+  ],
+  "feature_families_declared_unpopulated": [
+    "positioning",
+    "macro_growth"
+  ],
+  "approved_features": [
+    "spy_price_above_sma200",
+    "qqq_price_above_sma200",
+    "spy_return_63d",
+    "qqq_return_63d",
+    "vix_level",
+    "vix_change_20d",
+    "vix_term_structure_slope",
+    "hy_oas_level",
+    "hy_oas_change_20d",
+    "ig_oas_change_20d",
+    "dgs10_level",
+    "dgs2_level",
+    "yield_curve_10y_2y",
+    "dgs10_change_20d",
+    "net_liquidity_walcl_rrp_tga",
+    "net_liquidity_change_4w",
+    "sofr_level",
+    "financial_conditions_nfci",
+    "breakeven_5y",
+    "breakeven_5y_change_63d",
+    "commodity_return_63d",
+    "rsp_spy_relative_63d",
+    "qqq_spy_relative_63d",
+    "hyg_tlt_relative_63d",
+    "shy_spy_relative_63d",
+    "source_freshness_lag_days",
+    "missing_feature_count"
+  ],
+  "proposed_features": [
+    "sector_dispersion_63d"
+  ],
+  "regime_monitor_feature_set": "fs_regime_monitor_v0",
+  "critical_data_dependencies": [
+    "alfred_macro_vintage (HY/IG OAS, WALCL/RRP/TGA net liquidity, NFCI) — vintages required for PIT safety",
+    "stooq_ohlcv_mvp / tiingo_ohlcv_actions (SPY/QQQ/RSP/HYG/TLT/SHY/DBC prices)",
+    "cboe_vix_reference (VIX level + VIX3M term structure)",
+    "fred_macro_latest (DGS10/DGS2/T5YIE/SOFR — daily, near-final but verify revisions)"
+  ],
+  "not_implemented_yet": [
+    "real feature calculation on market data",
+    "macro/price ingestion or any network fetch",
+    "market regime classifier (Step 49, synthetic-only)",
+    "persistence of feature definitions/sets into the 45F SQLite registry",
+    "positioning family features (13F/ETF flows, P4)",
+    "macro_growth family features (PMI/employment nowcasts via ALFRED vintages)",
+    "sector ETF panel feeding sector_dispersion_63d (proposed)"
+  ]
+}

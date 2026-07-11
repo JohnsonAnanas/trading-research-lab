@@ -1,0 +1,3 @@
+series_id,provider,status,row_count,min_date,max_date,duplicate_date_count,missing_value_count,nonpositive_count,max_value,outlier_high_count,freshness_lag_days,source_caveat,content_hash_present
+VIX,cboe,WARN,9202,1990-01-02,2026-06-08,0,0,0,82.69,0,1,non_pit,True
+VIX3M,cboe,WARN,4205,2009-09-18,2026-06-08,0,0,0,72.98,0,1,non_pit,True

@@ -1,0 +1,14 @@
+regime,days,pct,never_triggered,too_frequent
+growth_risk_on,119,7.36,False,False
+broadening_cyclical,137,8.48,False,False
+inflation_commodity,306,18.94,False,False
+rates_stress,13,0.8,False,False
+credit_stress,0,0.0,True,False
+liquidity_stress,24,1.49,False,False
+volatility_shock,73,4.52,False,False
+recession,137,8.48,False,False
+recovery,0,0.0,True,False
+sideways_choppy,784,48.51,False,False
+bubble_euphoria,2,0.12,False,False
+deleveraging,0,0.0,True,False
+unknown,21,1.3,False,False

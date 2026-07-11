@@ -1,0 +1,4 @@
+series_id,provider,status,row_count,min_date,max_date,duplicate_key_count,missing_value_count,approx_weekday_gap_count,freshness_lag_days,is_vintage,known_at_policy,content_hash_present
+DGS10,fred,WARN,1608,2020-01-02,2026-06-05,0,0,69,4,False,fred_latest_known_at_release_mvp_non_pit,True
+DGS2,fred,WARN,1608,2020-01-02,2026-06-05,0,0,69,4,False,fred_latest_known_at_release_mvp_non_pit,True
+SOFR,fred,WARN,1605,2020-01-02,2026-06-05,0,0,72,4,False,fred_latest_known_at_release_mvp_non_pit,True

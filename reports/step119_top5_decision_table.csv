@@ -1,0 +1,6 @@
+hyp_id,category,falsification,tier,reason
+H13,credit_stress_proxy,PASS,WATCH,proxy voit les stress (OAS absent) MAIS distinction vs VIX non testee + 3 episodes seulement
+H11,breadth_rotation,KILL,KILL,RÉFUTÉE: dispersion aux transitions (0.0586) < interieur (0.0628)
+H04,regime_persistence,KILL,KILL,RÉFUTÉE: no_clear_signal (run median 3) PLUS persistant que growth (2)
+H09,breadth_rotation,PASS,PIT_READY,"distinct (120j/7.4%, multi-label), breadth-based (pas VIX/SPY)"
+H07,cross_asset_confirmation,PASS,PIT_READY,confirmation energie ajoute du signal inflation (0.49 vs 0.33)

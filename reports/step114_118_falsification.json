@@ -1,0 +1,76 @@
+{
+  "falsifications": [
+    {
+      "hypothesis": "H13",
+      "windows": [
+        {
+          "window": "COVID_2020",
+          "n_days": 30,
+          "hyg_drawdown_min": -0.2239,
+          "vix_max": 82.69,
+          "oas_pit_available": false
+        },
+        {
+          "window": "rates_2022",
+          "n_days": 209,
+          "hyg_drawdown_min": -0.1956,
+          "vix_max": 36.45,
+          "oas_pit_available": false
+        },
+        {
+          "window": "banking_2023",
+          "n_days": 18,
+          "hyg_drawdown_min": -0.174,
+          "vix_max": 26.52,
+          "oas_pit_available": false
+        }
+      ],
+      "n_deep_drawdown": 3,
+      "n_oas_blind": 3,
+      "verdict": "PASS",
+      "note": "proxy deteriorates in all credit windows AND OAS PIT is absent there (coverage complement)"
+    },
+    {
+      "hypothesis": "H11",
+      "median_dispersion_at_transition": 0.0586,
+      "median_dispersion_interior": 0.06277,
+      "n_transition_days": 311,
+      "verdict": "KILL",
+      "note": "dispersion higher at transitions than interiors"
+    },
+    {
+      "hypothesis": "H04",
+      "median_run_real": 2,
+      "median_run_no_clear": 3,
+      "real_regime": "growth_risk_on",
+      "p90_run_real": 13,
+      "verdict": "KILL",
+      "note": "a real regime should be stickier than the fallback"
+    },
+    {
+      "hypothesis": "H09",
+      "n_crowding_days": 120,
+      "freq_pct": 7.43,
+      "label_overlap": {
+        "volatility_shock": 15,
+        "no_clear_signal": 63,
+        "growth_risk_on": 33,
+        "recession": 7,
+        "inflation_commodity": 2
+      },
+      "dominant_label_share": 0.525,
+      "verdict": "PASS",
+      "note": "narrow tech + weak breadth identifies a distinct (crowding) state"
+    },
+    {
+      "hypothesis": "H07",
+      "n_commodity_pos": 592,
+      "n_confirmed": 514,
+      "n_unconfirmed": 78,
+      "inflation_share_confirmed": 0.492,
+      "inflation_share_unconfirmed": 0.333,
+      "verdict": "PASS",
+      "note": "energy-confirmed commodity strength maps to inflation more than unconfirmed"
+    }
+  ]
+}

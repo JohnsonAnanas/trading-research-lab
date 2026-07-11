@@ -1,0 +1,57 @@
+{
+  "step": "67",
+  "investigation": "credit_oas_alfred_coverage",
+  "plan_observation_start": "2020-01-01",
+  "plan_observation_end": "2026-06-09",
+  "series": [
+    {
+      "series_id": "BAMLH0A0HYM2",
+      "row_count": 785,
+      "obs_min": "2023-06-09",
+      "obs_max": "2026-06-05",
+      "realtime_start_min": "2023-06-09",
+      "realtime_start_max": "2026-06-05",
+      "realtime_start_equals_date": true,
+      "n_distinct_realtime_start": 785
+    },
+    {
+      "series_id": "BAMLC0A0CM",
+      "row_count": 784,
+      "obs_min": "2023-06-09",
+      "obs_max": "2026-06-05",
+      "realtime_start_min": "2023-06-09",
+      "realtime_start_max": "2026-06-05",
+      "realtime_start_equals_date": false,
+      "n_distinct_realtime_start": 783
+    }
+  ],
+  "reference_series_full_coverage": {
+    "series_id": "WALCL",
+    "row_count": 336,
+    "obs_min": "2020-01-01",
+    "obs_max": "2026-06-03",
+    "realtime_start_min": "2020-01-02",
+    "realtime_start_max": "2026-06-04",
+    "realtime_start_equals_date": false,
+    "n_distinct_realtime_start": 336
+  },
+  "conclusion": "ALFRED vintage (realtime) archive for ICE BofA OAS indices is limited to ~3 years; observation history starts at the realtime retention horizon (2023-06-09 == end-3y). Each row has realtime_start==date and realtime_end clamped to the requested end -> single-vintage, no revisions. NOT a request bug (WALCL returns 2020+). Full OAS observation history (1996+) exists only via FRED latest (non-PIT).",
+  "likely_reasons": [
+    "ALFRED vintage retention for ICE BofA OAS series limited to ~3 years (provider-side archive horizon)",
+    "These OAS index levels are not revised, so only one vintage per date exists",
+    "Requesting vintage mode (realtime range) therefore returns only the ~3y archived window"
+  ],
+  "ruled_out": [
+    "wrong series id (BAMLH0A0HYM2=HY OAS, BAMLC0A0CM=IG OAS are correct)",
+    "our request (observation_start=2020) \u2014 WALCL returned 2020+ with same params"
+  ],
+  "alternatives_no_fetch_no_fallback": [
+    "FRED latest fredgraph BAMLH0A0HYM2/BAMLC0A0CM: full history 1996+ but NON-PIT (revised levels) -> usable only as labelled context, never as PIT, never silent fallback",
+    "HYG/TLT 63d relative (already fetched Step 61, price-based credit risk-appetite proxy, PIT-clean from prices, 2020+)",
+    "paid ICE/credit data (out of scope)"
+  ],
+  "decision": "Keep PIT HY/IG OAS at ~3y coverage (2023-06-09+) for now; for longer credit-stress context use the HYG/TLT price proxy already available. Do NOT silently substitute FRED-latest OAS. No fabrication.",
+  "no_new_fetch": true,
+  "uses_strategy": false,
+  "is_trade_signal": false
+}

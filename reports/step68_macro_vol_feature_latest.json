@@ -1,0 +1,190 @@
+{
+  "step": "68",
+  "n_feature_values": 16,
+  "feature_ids": [
+    "dgs10_level",
+    "dgs2_level",
+    "dgs10_change_20d",
+    "sofr_level",
+    "yield_curve_10y_2y",
+    "vix_level",
+    "vix_change_20d",
+    "vix_term_structure_slope",
+    "net_liquidity_walcl_rrp_tga",
+    "net_liquidity_change_4w",
+    "financial_conditions_nfci",
+    "breakeven_5y",
+    "breakeven_5y_change_63d",
+    "hy_oas_level",
+    "hy_oas_change_20d",
+    "ig_oas_change_20d"
+  ],
+  "panel_asof_max": "2026-06-08",
+  "latest": {
+    "dgs10_level": {
+      "value": 4.55,
+      "value_type": "float",
+      "reference_date": "2026-06-05",
+      "known_at": "2026-06-09T11:41:25.036124+00:00",
+      "source_provider": "fred",
+      "point_in_time_caveat": true,
+      "limited_history": false,
+      "source_snapshot_id": "snap_fred_dgs10_a384a3bb1e15"
+    },
+    "dgs2_level": {
+      "value": 4.17,
+      "value_type": "float",
+      "reference_date": "2026-06-05",
+      "known_at": "2026-06-09T11:41:25.263609+00:00",
+      "source_provider": "fred",
+      "point_in_time_caveat": true,
+      "limited_history": false,
+      "source_snapshot_id": "snap_fred_dgs2_8db9cfcd1427"
+    },
+    "dgs10_change_20d": {
+      "value": 0.14,
+      "value_type": "float",
+      "reference_date": "2026-06-05",
+      "known_at": "2026-06-09T11:41:25.036124+00:00",
+      "source_provider": "fred",
+      "point_in_time_caveat": true,
+      "limited_history": false,
+      "source_snapshot_id": "snap_fred_dgs10_a384a3bb1e15"
+    },
+    "sofr_level": {
+      "value": 3.63,
+      "value_type": "float",
+      "reference_date": "2026-06-05",
+      "known_at": "2026-06-09T11:41:25.407298+00:00",
+      "source_provider": "fred",
+      "point_in_time_caveat": true,
+      "limited_history": false,
+      "source_snapshot_id": "snap_fred_sofr_34593d5e7bb2"
+    },
+    "yield_curve_10y_2y": {
+      "value": 0.38,
+      "value_type": "float",
+      "reference_date": "2026-06-05",
+      "known_at": "2026-06-09T11:41:25.263609+00:00",
+      "source_provider": "fred",
+      "point_in_time_caveat": true,
+      "limited_history": false,
+      "source_snapshot_id": "snap_fred_dgs10_a384a3bb1e15+snap_fred_dgs2_8db9cfcd1427"
+    },
+    "vix_level": {
+      "value": 18.92,
+      "value_type": "float",
+      "reference_date": "2026-06-08",
+      "known_at": "2026-06-09T12:52:23.607666+00:00",
+      "source_provider": "cboe",
+      "point_in_time_caveat": true,
+      "limited_history": false,
+      "source_snapshot_id": "snap_cboe_vix_0797b8da2ecf"
+    },
+    "vix_change_20d": {
+      "value": 0.54,
+      "value_type": "float",
+      "reference_date": "2026-06-08",
+      "known_at": "2026-06-09T12:52:23.607666+00:00",
+      "source_provider": "cboe",
+      "point_in_time_caveat": true,
+      "limited_history": false,
+      "source_snapshot_id": "snap_cboe_vix_0797b8da2ecf"
+    },
+    "vix_term_structure_slope": {
+      "value": 0.098837,
+      "value_type": "float",
+      "reference_date": "2026-06-08",
+      "known_at": "2026-06-09T12:52:24.166679+00:00",
+      "source_provider": "cboe",
+      "point_in_time_caveat": true,
+      "limited_history": false,
+      "source_snapshot_id": "snap_cboe_vix_0797b8da2ecf+snap_cboe_vix3m_7bd293823566"
+    },
+    "net_liquidity_walcl_rrp_tga": {
+      "value": 5833720.0,
+      "value_type": "float",
+      "reference_date": "2026-06-03",
+      "known_at": "2026-06-04T00:00:00+00:00",
+      "source_provider": "alfred",
+      "point_in_time_caveat": false,
+      "limited_history": false,
+      "source_snapshot_id": "snap_alfred_walcl_d07ea6ae3b14+snap_alfred_rrpontsyd_0dff115c03c3+snap_alfred_wtregen_e965234b0d6f"
+    },
+    "net_liquidity_change_4w": {
+      "value": 3609.0,
+      "value_type": "float",
+      "reference_date": "2026-06-03",
+      "known_at": "2026-06-04T00:00:00+00:00",
+      "source_provider": "alfred",
+      "point_in_time_caveat": false,
+      "limited_history": false,
+      "source_snapshot_id": "snap_alfred_walcl_d07ea6ae3b14+snap_alfred_rrpontsyd_0dff115c03c3+snap_alfred_wtregen_e965234b0d6f"
+    },
+    "financial_conditions_nfci": {
+      "value": -0.494,
+      "value_type": "float",
+      "reference_date": "2026-05-29",
+      "known_at": "2026-06-03T00:00:00+00:00",
+      "source_provider": "alfred",
+      "point_in_time_caveat": false,
+      "limited_history": false,
+      "source_snapshot_id": "snap_alfred_nfci_c380d1711579"
+    },
+    "breakeven_5y": {
+      "value": 2.47,
+      "value_type": "float",
+      "reference_date": "2026-06-08",
+      "known_at": "2026-06-08T00:00:00+00:00",
+      "source_provider": "alfred",
+      "point_in_time_caveat": false,
+      "limited_history": false,
+      "source_snapshot_id": "snap_alfred_t5yie_f101a10d5b5f"
+    },
+    "breakeven_5y_change_63d": {
+      "value": -0.06,
+      "value_type": "float",
+      "reference_date": "2026-06-08",
+      "known_at": "2026-06-08T00:00:00+00:00",
+      "source_provider": "alfred",
+      "point_in_time_caveat": false,
+      "limited_history": false,
+      "source_snapshot_id": "snap_alfred_t5yie_f101a10d5b5f"
+    },
+    "hy_oas_level": {
+      "value": 276.0,
+      "value_type": "float",
+      "reference_date": "2026-06-05",
+      "known_at": "2026-06-05T00:00:00+00:00",
+      "source_provider": "alfred",
+      "point_in_time_caveat": false,
+      "limited_history": true,
+      "source_snapshot_id": "snap_alfred_bamlh0a0hym2_fe8f5bff682b"
+    },
+    "hy_oas_change_20d": {
+      "value": -3.0,
+      "value_type": "float",
+      "reference_date": "2026-06-05",
+      "known_at": "2026-06-05T00:00:00+00:00",
+      "source_provider": "alfred",
+      "point_in_time_caveat": false,
+      "limited_history": true,
+      "source_snapshot_id": "snap_alfred_bamlh0a0hym2_fe8f5bff682b"
+    },
+    "ig_oas_change_20d": {
+      "value": -4.0,
+      "value_type": "float",
+      "reference_date": "2026-06-05",
+      "known_at": "2026-06-05T00:00:00+00:00",
+      "source_provider": "alfred",
+      "point_in_time_caveat": false,
+      "limited_history": true,
+      "source_snapshot_id": "snap_alfred_bamlc0a0cm_82a21210b50f"
+    }
+  },
+  "is_trade_signal": false,
+  "uses_regime_classification": false,
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "feature_artifact_path": "data\\lake\\features\\macro_vol\\step68_macro_vol_features.jsonl"
+}

@@ -1,0 +1,85 @@
+{
+  "plan_id": "plan_tiingo_first_fetch_v0",
+  "requests": [
+    {
+      "request_id": "req_tiingo_ohlcv_first_v0",
+      "provider": "tiingo",
+      "source_id": "tiingo_ohlcv_actions",
+      "dataset_name": "ohlcv_daily_raw",
+      "instruments": [
+        "SPY",
+        "QQQ",
+        "GLD",
+        "SHY",
+        "TLT",
+        "DBC",
+        "RSP",
+        "HYG"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "output_format": "jsonl",
+      "known_at_policy": "fetch_time_as_known_at_mvp_non_pit",
+      "survivorship_free": false,
+      "point_in_time_support": false,
+      "network_allowed": false,
+      "created_at": "2026-06-09T00:00:00+00:00",
+      "reason": "First programmatic OHLCV fetch via Tiingo API (MVP) for regime feature inputs.",
+      "risk_notes": "Tiingo MVP API: NOT survivorship-free; freemium/paid; API token required (env TIINGO_API_TOKEN, never committed); license forbids redistribution; known_at = fetch time (non-PIT). Dividends/splits separated (divCash/splitFactor).",
+      "metadata": {
+        "token_required": true,
+        "token_env_var": "TIINGO_API_TOKEN",
+        "auth": "token supplied at execution time via env var; never in the plan/repo",
+        "planned_endpoints": {
+          "SPY": "https://api.tiingo.com/tiingo/daily/spy/prices?startDate=2020-01-01&endDate=2026-06-09&format=json",
+          "QQQ": "https://api.tiingo.com/tiingo/daily/qqq/prices?startDate=2020-01-01&endDate=2026-06-09&format=json",
+          "GLD": "https://api.tiingo.com/tiingo/daily/gld/prices?startDate=2020-01-01&endDate=2026-06-09&format=json",
+          "SHY": "https://api.tiingo.com/tiingo/daily/shy/prices?startDate=2020-01-01&endDate=2026-06-09&format=json",
+          "TLT": "https://api.tiingo.com/tiingo/daily/tlt/prices?startDate=2020-01-01&endDate=2026-06-09&format=json",
+          "DBC": "https://api.tiingo.com/tiingo/daily/dbc/prices?startDate=2020-01-01&endDate=2026-06-09&format=json",
+          "RSP": "https://api.tiingo.com/tiingo/daily/rsp/prices?startDate=2020-01-01&endDate=2026-06-09&format=json",
+          "HYG": "https://api.tiingo.com/tiingo/daily/hyg/prices?startDate=2020-01-01&endDate=2026-06-09&format=json"
+        },
+        "separated_actions": [
+          "divCash",
+          "splitFactor"
+        ],
+        "fetch_executed": false
+      }
+    }
+  ],
+  "created_at": "2026-06-09T00:00:00+00:00",
+  "requires_explicit_go": true,
+  "network_allowed": false,
+  "target_lake_root": "data/lake",
+  "target_registry_path": "data/registry.sqlite",
+  "expected_artifacts": [
+    "data/lake/tiingo/ohlcv_daily_raw/<instrument_id>/<snapshot_id>/part.jsonl (SPY)",
+    "data/lake/tiingo/ohlcv_daily_raw/<instrument_id>/<snapshot_id>/part.jsonl (QQQ)",
+    "data/lake/tiingo/ohlcv_daily_raw/<instrument_id>/<snapshot_id>/part.jsonl (GLD)",
+    "data/lake/tiingo/ohlcv_daily_raw/<instrument_id>/<snapshot_id>/part.jsonl (SHY)",
+    "data/lake/tiingo/ohlcv_daily_raw/<instrument_id>/<snapshot_id>/part.jsonl (TLT)",
+    "data/lake/tiingo/ohlcv_daily_raw/<instrument_id>/<snapshot_id>/part.jsonl (DBC)",
+    "data/lake/tiingo/ohlcv_daily_raw/<instrument_id>/<snapshot_id>/part.jsonl (RSP)",
+    "data/lake/tiingo/ohlcv_daily_raw/<instrument_id>/<snapshot_id>/part.jsonl (HYG)",
+    "registry: source(tiingo_ohlcv_actions)",
+    "registry: dataset_snapshot per instrument"
+  ],
+  "validation_checks": [
+    "source policy: tiingo_ohlcv_actions accepted for usage='programmatic_fetch'",
+    "token present in env TIINGO_API_TOKEN (checked at execution time, never committed)",
+    "no-network assertion passes (network_allowed=False until explicit run)",
+    "explicit GO required before execution",
+    "each parsed bar validates (positive prices, coherent high/low, known_at >= event_time)",
+    "divCash/splitFactor preserved as separate action metadata",
+    "writes only under explicit lake_root + registry_path (both gitignored)"
+  ],
+  "caveats": [
+    "NOT survivorship-free.",
+    "freemium/paid — verify plan coverage before relying on it.",
+    "API token is a secret: env TIINGO_API_TOKEN only, never committed.",
+    "license forbids redistribution of the data.",
+    "known_at = fetch time (MVP, non-PIT)."
+  ]
+}

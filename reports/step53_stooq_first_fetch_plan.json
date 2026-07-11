@@ -1,0 +1,77 @@
+{
+  "plan_id": "plan_stooq_first_fetch_v0",
+  "requests": [
+    {
+      "request_id": "req_stooq_ohlcv_first_v0",
+      "provider": "stooq",
+      "source_id": "stooq_ohlcv_mvp",
+      "dataset_name": "ohlcv_daily_raw",
+      "instruments": [
+        "SPY",
+        "QQQ",
+        "GLD",
+        "SHY",
+        "TLT",
+        "DBC",
+        "RSP",
+        "HYG"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "output_format": "jsonl",
+      "known_at_policy": "fetch_time_as_known_at_mvp_non_pit",
+      "survivorship_free": false,
+      "point_in_time_support": false,
+      "network_allowed": false,
+      "created_at": "2026-06-09T00:00:00+00:00",
+      "reason": "First real OHLCV fetch (MVP) for the liquid-ETF regime feature inputs.",
+      "risk_notes": "Stooq MVP: NOT survivorship-free; opaque adjustments; known_at = fetch time (non-PIT); ETF/liquid only; no corporate actions / total-return yet.",
+      "metadata": {
+        "planned_urls": {
+          "SPY": "https://stooq.com/q/d/l/?s=spy.us&i=d",
+          "QQQ": "https://stooq.com/q/d/l/?s=qqq.us&i=d",
+          "GLD": "https://stooq.com/q/d/l/?s=gld.us&i=d",
+          "SHY": "https://stooq.com/q/d/l/?s=shy.us&i=d",
+          "TLT": "https://stooq.com/q/d/l/?s=tlt.us&i=d",
+          "DBC": "https://stooq.com/q/d/l/?s=dbc.us&i=d",
+          "RSP": "https://stooq.com/q/d/l/?s=rsp.us&i=d",
+          "HYG": "https://stooq.com/q/d/l/?s=hyg.us&i=d"
+        },
+        "fetch_executed": false
+      }
+    }
+  ],
+  "created_at": "2026-06-09T00:00:00+00:00",
+  "requires_explicit_go": true,
+  "network_allowed": false,
+  "target_lake_root": "data/lake",
+  "target_registry_path": "data/registry.sqlite",
+  "expected_artifacts": [
+    "data/lake/stooq/ohlcv_daily_raw/<snapshot_id>/part.jsonl (SPY)",
+    "data/lake/stooq/ohlcv_daily_raw/<snapshot_id>/part.jsonl (QQQ)",
+    "data/lake/stooq/ohlcv_daily_raw/<snapshot_id>/part.jsonl (GLD)",
+    "data/lake/stooq/ohlcv_daily_raw/<snapshot_id>/part.jsonl (SHY)",
+    "data/lake/stooq/ohlcv_daily_raw/<snapshot_id>/part.jsonl (TLT)",
+    "data/lake/stooq/ohlcv_daily_raw/<snapshot_id>/part.jsonl (DBC)",
+    "data/lake/stooq/ohlcv_daily_raw/<snapshot_id>/part.jsonl (RSP)",
+    "data/lake/stooq/ohlcv_daily_raw/<snapshot_id>/part.jsonl (HYG)",
+    "registry: source(stooq_ohlcv_mvp)",
+    "registry: dataset_snapshot(snap_stooq_<hash16>) per instrument"
+  ],
+  "validation_checks": [
+    "source policy: stooq_ohlcv_mvp approved as primary historical OHLCV",
+    "no-network assertion passes (network_allowed=False)",
+    "explicit GO required before execution",
+    "each parsed bar validates (positive prices, coherent high/low, known_at >= event_time)",
+    "content_hash deterministic; dataset labelled survivorship_free=false",
+    "writes only under explicit lake_root + registry_path (both gitignored)"
+  ],
+  "caveats": [
+    "NOT survivorship-free (ETF/liquid only).",
+    "known_at = fetch time (MVP, non-PIT) — not vintage-robust.",
+    "no corporate actions ingested yet; no total-return reconstruction yet.",
+    "opaque Stooq adjustments; cross-check only against Yahoo if needed.",
+    "first fetch is small (8 ETFs) and reversible (data is gitignored)."
+  ]
+}

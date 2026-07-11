@@ -1,0 +1,13 @@
+{
+  "plan_id": "plan_macro_first_fetch_v0",
+  "subset": "alfred_vintage",
+  "executed": false,
+  "reason_not_executed": "FRED_API_KEY not visible in the builder session (preflight: missing); ALFRED vintages not fetched. NO fallback to FRED latest (would poison the PIT layer).",
+  "series_planned": ["WALCL", "RRPONTSYD", "WTREGEN", "NFCI", "BAMLH0A0HYM2", "BAMLC0A0CM", "T5YIE"],
+  "requests_succeeded": [],
+  "requests_failed": [],
+  "requests_pending_key": ["WALCL", "RRPONTSYD", "WTREGEN", "NFCI", "BAMLH0A0HYM2", "BAMLC0A0CM", "T5YIE"],
+  "key_present_in_manifest": false,
+  "no_fred_fallback_for_alfred": true,
+  "is_trade_signal": false
+}

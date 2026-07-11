@@ -1,0 +1,343 @@
+{
+  "step": "70",
+  "panel_status": "WARN",
+  "n_features": 30,
+  "n_blocking_fail": 0,
+  "audits": {
+    "price_cross_asset": "WARN",
+    "macro_vol": "WARN"
+  },
+  "feature_ids": [
+    "breakeven_5y",
+    "breakeven_5y_change_63d",
+    "commodity_return_63d",
+    "dbc_return_63d",
+    "dgs10_change_20d",
+    "dgs10_level",
+    "dgs2_level",
+    "financial_conditions_nfci",
+    "hy_oas_change_20d",
+    "hy_oas_level",
+    "hyg_return_63d",
+    "hyg_tlt_relative_63d",
+    "ig_oas_change_20d",
+    "net_liquidity_change_4w",
+    "net_liquidity_walcl_rrp_tga",
+    "qqq_price_above_sma200",
+    "qqq_return_63d",
+    "qqq_spy_relative_63d",
+    "rsp_return_63d",
+    "rsp_spy_relative_63d",
+    "shy_return_63d",
+    "shy_spy_relative_63d",
+    "sofr_level",
+    "spy_price_above_sma200",
+    "spy_return_63d",
+    "tlt_return_63d",
+    "vix_change_20d",
+    "vix_level",
+    "vix_term_structure_slope",
+    "yield_curve_10y_2y"
+  ],
+  "features": {
+    "spy_return_63d": {
+      "value": 0.08605014,
+      "group": "price_cross_asset",
+      "family": "price_trend",
+      "audit_status": "WARN",
+      "caveats": [
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "qqq_return_63d": {
+      "value": 0.16399786,
+      "group": "price_cross_asset",
+      "family": "price_trend",
+      "audit_status": "WARN",
+      "caveats": [
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "rsp_return_63d": {
+      "value": 0.04381484,
+      "group": "price_cross_asset",
+      "family": "price_trend",
+      "audit_status": "WARN",
+      "caveats": [
+        "supporting (not in Step-48 catalogue)",
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "hyg_return_63d": {
+      "value": -0.00788934,
+      "group": "price_cross_asset",
+      "family": "price_trend",
+      "audit_status": "WARN",
+      "caveats": [
+        "supporting (not in Step-48 catalogue)",
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "tlt_return_63d": {
+      "value": -0.05304666,
+      "group": "price_cross_asset",
+      "family": "price_trend",
+      "audit_status": "WARN",
+      "caveats": [
+        "supporting (not in Step-48 catalogue)",
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "shy_return_63d": {
+      "value": -0.01056669,
+      "group": "price_cross_asset",
+      "family": "price_trend",
+      "audit_status": "WARN",
+      "caveats": [
+        "supporting (not in Step-48 catalogue)",
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "dbc_return_63d": {
+      "value": 0.08236414,
+      "group": "price_cross_asset",
+      "family": "price_trend",
+      "audit_status": "WARN",
+      "caveats": [
+        "supporting (not in Step-48 catalogue)",
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "qqq_spy_relative_63d": {
+      "value": 0.07794772,
+      "group": "price_cross_asset",
+      "family": "leadership",
+      "audit_status": "WARN",
+      "caveats": [
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "rsp_spy_relative_63d": {
+      "value": -0.04223529,
+      "group": "price_cross_asset",
+      "family": "breadth",
+      "audit_status": "WARN",
+      "caveats": [
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "hyg_tlt_relative_63d": {
+      "value": 0.04515732,
+      "group": "price_cross_asset",
+      "family": "risk_appetite",
+      "audit_status": "WARN",
+      "caveats": [
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "shy_spy_relative_63d": {
+      "value": -0.09661682,
+      "group": "price_cross_asset",
+      "family": "risk_appetite",
+      "audit_status": "WARN",
+      "caveats": [
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "commodity_return_63d": {
+      "value": 0.08236414,
+      "group": "price_cross_asset",
+      "family": "inflation",
+      "audit_status": "WARN",
+      "caveats": [
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "spy_price_above_sma200": {
+      "value": true,
+      "group": "price_cross_asset",
+      "family": "price_trend",
+      "audit_status": "WARN",
+      "caveats": [
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "qqq_price_above_sma200": {
+      "value": true,
+      "group": "price_cross_asset",
+      "family": "price_trend",
+      "audit_status": "WARN",
+      "caveats": [
+        "known_at=fetch_time MVP (non-PIT)"
+      ]
+    },
+    "dgs10_level": {
+      "value": 4.55,
+      "group": "macro_vol",
+      "family": "fred",
+      "audit_status": "WARN",
+      "caveats": [
+        "non-PIT (fred)"
+      ],
+      "reference_date": "2026-06-05"
+    },
+    "dgs2_level": {
+      "value": 4.17,
+      "group": "macro_vol",
+      "family": "fred",
+      "audit_status": "WARN",
+      "caveats": [
+        "non-PIT (fred)"
+      ],
+      "reference_date": "2026-06-05"
+    },
+    "dgs10_change_20d": {
+      "value": 0.14,
+      "group": "macro_vol",
+      "family": "fred",
+      "audit_status": "WARN",
+      "caveats": [
+        "non-PIT (fred)"
+      ],
+      "reference_date": "2026-06-05"
+    },
+    "sofr_level": {
+      "value": 3.63,
+      "group": "macro_vol",
+      "family": "fred",
+      "audit_status": "WARN",
+      "caveats": [
+        "non-PIT (fred)"
+      ],
+      "reference_date": "2026-06-05"
+    },
+    "yield_curve_10y_2y": {
+      "value": 0.38,
+      "group": "macro_vol",
+      "family": "fred",
+      "audit_status": "WARN",
+      "caveats": [
+        "non-PIT (fred)"
+      ],
+      "reference_date": "2026-06-05"
+    },
+    "vix_level": {
+      "value": 18.92,
+      "group": "macro_vol",
+      "family": "cboe",
+      "audit_status": "WARN",
+      "caveats": [
+        "non-PIT (cboe)"
+      ],
+      "reference_date": "2026-06-08"
+    },
+    "vix_change_20d": {
+      "value": 0.54,
+      "group": "macro_vol",
+      "family": "cboe",
+      "audit_status": "WARN",
+      "caveats": [
+        "non-PIT (cboe)"
+      ],
+      "reference_date": "2026-06-08"
+    },
+    "vix_term_structure_slope": {
+      "value": 0.098837,
+      "group": "macro_vol",
+      "family": "cboe",
+      "audit_status": "WARN",
+      "caveats": [
+        "non-PIT (cboe)"
+      ],
+      "reference_date": "2026-06-08"
+    },
+    "net_liquidity_walcl_rrp_tga": {
+      "value": 5833720.0,
+      "group": "macro_vol",
+      "family": "alfred",
+      "audit_status": "PASS",
+      "caveats": [
+        "PIT vintage (alfred)"
+      ],
+      "reference_date": "2026-06-03"
+    },
+    "net_liquidity_change_4w": {
+      "value": 3609.0,
+      "group": "macro_vol",
+      "family": "alfred",
+      "audit_status": "PASS",
+      "caveats": [
+        "PIT vintage (alfred)"
+      ],
+      "reference_date": "2026-06-03"
+    },
+    "financial_conditions_nfci": {
+      "value": -0.494,
+      "group": "macro_vol",
+      "family": "alfred",
+      "audit_status": "PASS",
+      "caveats": [
+        "PIT vintage (alfred)"
+      ],
+      "reference_date": "2026-05-29"
+    },
+    "breakeven_5y": {
+      "value": 2.47,
+      "group": "macro_vol",
+      "family": "alfred",
+      "audit_status": "PASS",
+      "caveats": [
+        "PIT vintage (alfred)"
+      ],
+      "reference_date": "2026-06-08"
+    },
+    "breakeven_5y_change_63d": {
+      "value": -0.06,
+      "group": "macro_vol",
+      "family": "alfred",
+      "audit_status": "PASS",
+      "caveats": [
+        "PIT vintage (alfred)"
+      ],
+      "reference_date": "2026-06-08"
+    },
+    "hy_oas_level": {
+      "value": 2.76,
+      "group": "macro_vol",
+      "family": "alfred",
+      "audit_status": "WARN",
+      "caveats": [
+        "PIT vintage (alfred)",
+        "limited_history (~3y)"
+      ],
+      "reference_date": "2026-06-05"
+    },
+    "hy_oas_change_20d": {
+      "value": -0.03,
+      "group": "macro_vol",
+      "family": "alfred",
+      "audit_status": "WARN",
+      "caveats": [
+        "PIT vintage (alfred)",
+        "limited_history (~3y)"
+      ],
+      "reference_date": "2026-06-05"
+    },
+    "ig_oas_change_20d": {
+      "value": -0.04,
+      "group": "macro_vol",
+      "family": "alfred",
+      "audit_status": "WARN",
+      "caveats": [
+        "PIT vintage (alfred)",
+        "limited_history (~3y)"
+      ],
+      "reference_date": "2026-06-05"
+    }
+  },
+  "is_trade_signal": false,
+  "uses_regime_classification": false,
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "note": "read-only feature panel; no interpretation/regime/signal"
+}

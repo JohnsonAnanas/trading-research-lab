@@ -1,0 +1,66 @@
+{
+  "step": "47",
+  "created": "2026-06-08",
+  "horizon_months": 12,
+  "guiding_principle": "Seek structural, explainable, testable edges on point-in-time data with hostile validation; understand why before whether; ~90% of ideas must die.",
+  "priority_focus": ["macro/regime", "cross-asset", "volatility/VRP", "trend on liquid instruments"],
+  "deprioritized": ["single-name stock-picking (needs paid survivorship-free data)", "statistical arbitrage (overfit)", "HFT/microstructure (latency)"],
+  "phases": [
+    {
+      "phase": 1,
+      "name": "Data foundations",
+      "months": "1-2",
+      "goal": "P1 point-in-time data socle: OHLCV total-return (reconstructed) + ALFRED macro vintages + rates + credit + VIX, registered, in a parquet lake.",
+      "deliverables": ["source-aware ingestion (46E)", "feature store v0", "P1 data ingested (offline then controlled fetch)"],
+      "passage_criteria": "For a given t, produce a PIT-correct total-return panel + macro as known at t, with full lineage; no-lookahead tests green."
+    },
+    {
+      "phase": 2,
+      "name": "Market understanding",
+      "months": "2-4",
+      "goal": "Read-only market regime monitor (credit/curve/vol/liquidity/breadth) + regime map from PIT data.",
+      "deliverables": ["descriptive regime classifier", "daily state vector", "transition detection", "readable reports"],
+      "passage_criteria": "Reproducible regimes (same data -> same labels), per-regime asset performance documented, no execution decision."
+    },
+    {
+      "phase": 3,
+      "name": "First simple edges",
+      "months": "4-6",
+      "goal": "Test 2-3 priority hypotheses (macro trend cross-asset, VRP indices, credit/liquidity overlay) per protocol - no more.",
+      "deliverables": ["hypothesis sheets", "in/out backtests to standards", "verdicts"],
+      "passage_criteria": "At least 1 net-of-cost BACKTEST_CANDIDATE with understood mechanism; others killed and documented."
+    },
+    {
+      "phase": 4,
+      "name": "Robust validation",
+      "months": "6-8",
+      "goal": "Hostile validation of survivors: walk-forward, regimes, stress, multiple-testing (Deflated Sharpe), capacity.",
+      "deliverables": ["robustness reports", "populated experiment registry"],
+      "passage_criteria": "At least 1 ROBUSTNESS_CANDIDATE (walk-forward >=2/3, stable, multiple-testing corrected); else back to Phase 3 with new hypotheses (no re-tuning)."
+    },
+    {
+      "phase": 5,
+      "name": "Portfolio / risk",
+      "months": "8-10",
+      "goal": "Combine robust edges into a theoretical portfolio (vol targeting, correlations, defensive overlay calibrated to not bleed in bull), prudent Kelly sizing.",
+      "deliverables": ["theoretical portfolio construction", "risk-adjusted metrics", "tail risk"],
+      "passage_criteria": "Portfolio robust per regime, estimated capacity, acceptable drawdown/tail."
+    },
+    {
+      "phase": 6,
+      "name": "Paper sandbox (optional)",
+      "months": "10-12",
+      "goal": "Shadow observation (live, no capital) 30-60 days, then optional paper trading under explicit human GO - only if everything else passed.",
+      "deliverables": ["shadow logs", "backtest-vs-live comparison", "promotion dossier"],
+      "passage_criteria": "Shadow/backtest consistency; explicit human decision for any paper->capital step (never automatic)."
+    }
+  ],
+  "cross_cutting_rules": [
+    "No edge hypothesis before foundations (Phase 1-2) are solid.",
+    "No re-tuning after a validation failure; new hypotheses on fresh data.",
+    "KILL is the most frequent and healthy outcome (~90%).",
+    "Never commit market data; everything enters with known_at.",
+    "Research never triggers execution; capital only under human GO."
+  ],
+  "next_step_recommendation": "Step 46E - source-aware ingestion dry-run (foundations Phase 1)."
+}

@@ -1,0 +1,10 @@
+calculator,inputs,lookback,current_bar_policy,known_at_policy,insufficient_history_behavior,output,notes
+simple_return,one series,lookback_days,include_current_bar,reads only points with known_at <= asof_date,raises InsufficientHistoryError,percentage return (cur/past - 1),ln/ratio uses current bar as endpoint
+log_return,one series,lookback_days,include_current_bar,reads only points with known_at <= asof_date,raises InsufficientHistoryError,log return (ln(cur/past)),uses current bar as endpoint
+simple_moving_average,one series,window_days,exclude_current_bar,reads only points with known_at <= asof_date,raises InsufficientHistoryError,level (mean(window before current)),EXCLUDES current bar
+price_above_sma,one series,window_days,exclude_current_bar,reads only points with known_at <= asof_date,raises InsufficientHistoryError,bool (current > SMA),SMA excludes current bar
+change_over_window,one series,lookback_days,include_current_bar,reads only points with known_at <= asof_date,raises InsufficientHistoryError,absolute change (cur - past),uses current bar as endpoint
+spread,two series,n/a (latest),include_current_bar,reads only points with known_at <= asof_date,raises InsufficientHistoryError,difference (a - b),uses latest visible of each
+ratio,two series,n/a (latest),include_current_bar,reads only points with known_at <= asof_date,raises InsufficientHistoryError,ratio (a / b),uses latest visible of each
+zscore,one series,window_days,exclude_current_bar,reads only points with known_at <= asof_date,raises InsufficientHistoryError,z-score ((cur - mean)/std),EXCLUDES current bar from mean/std
+realized_volatility,one series,window_days,include_current_bar,reads only points with known_at <= asof_date,raises InsufficientHistoryError,annualized vol (stdev(log returns)*sqrt(252)),uses returns incl current endpoint

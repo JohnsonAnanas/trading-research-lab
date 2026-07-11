@@ -1,0 +1,84 @@
+{
+  "plan_id": "plan_stooq_first_fetch_v0",
+  "provider": "stooq",
+  "executed": true,
+  "all_succeeded": false,
+  "started_at": "2026-06-09T08:22:21.405297+00:00",
+  "finished_at": "2026-06-09T08:22:22.572756+00:00",
+  "lake_root": "data/lake",
+  "registry_path": "data/registry.sqlite",
+  "known_at_policy": "fetch_time_as_known_at_mvp_non_pit",
+  "instruments_attempted": [
+    "SPY",
+    "QQQ",
+    "GLD",
+    "SHY",
+    "TLT",
+    "DBC",
+    "RSP",
+    "HYG"
+  ],
+  "instruments_succeeded": [],
+  "instruments_failed": [
+    "SPY",
+    "QQQ",
+    "GLD",
+    "SHY",
+    "TLT",
+    "DBC",
+    "RSP",
+    "HYG"
+  ],
+  "instruments": [
+    {
+      "symbol": "SPY",
+      "status": "failed",
+      "error": "SPY: response does not look like CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no'"
+    },
+    {
+      "symbol": "QQQ",
+      "status": "failed",
+      "error": "QQQ: response does not look like CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no'"
+    },
+    {
+      "symbol": "GLD",
+      "status": "failed",
+      "error": "GLD: response does not look like CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no'"
+    },
+    {
+      "symbol": "SHY",
+      "status": "failed",
+      "error": "SHY: response does not look like CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no'"
+    },
+    {
+      "symbol": "TLT",
+      "status": "failed",
+      "error": "TLT: response does not look like CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no'"
+    },
+    {
+      "symbol": "DBC",
+      "status": "failed",
+      "error": "DBC: response does not look like CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no'"
+    },
+    {
+      "symbol": "RSP",
+      "status": "failed",
+      "error": "RSP: response does not look like CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no'"
+    },
+    {
+      "symbol": "HYG",
+      "status": "failed",
+      "error": "HYG: response does not look like CSV: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"no'"
+    }
+  ],
+  "caveats": [
+    "non-survivorship-free",
+    "known_at = fetch time (MVP, non-PIT)",
+    "ETF/liquid only",
+    "no corporate actions yet",
+    "no total-return yet"
+  ],
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "is_trade_signal": false
+}

@@ -1,0 +1,44 @@
+{
+  "step": "93",
+  "asof_date": "2026-06-08",
+  "n_feature_values": 4,
+  "feature_ids": [
+    "hyg_tlt_relative_63d",
+    "hyg_tlt_relative_126d",
+    "hyg_vs_shy_relative",
+    "hyg_drawdown"
+  ],
+  "latest": {
+    "hyg_tlt_relative_63d": {
+      "value": 0.03592561,
+      "credit_proxy_price_based": true,
+      "not_oas_pit": true,
+      "reference_date": "2026-06-08"
+    },
+    "hyg_tlt_relative_126d": {
+      "value": 0.03021489,
+      "credit_proxy_price_based": true,
+      "not_oas_pit": true,
+      "reference_date": "2026-06-08"
+    },
+    "hyg_vs_shy_relative": {
+      "value": 0.00730385,
+      "credit_proxy_price_based": true,
+      "not_oas_pit": true,
+      "reference_date": "2026-06-08"
+    },
+    "hyg_drawdown": {
+      "value": -0.10177542,
+      "credit_proxy_price_based": true,
+      "not_oas_pit": true,
+      "reference_date": "2026-06-08"
+    }
+  },
+  "credit_proxy_price_based": true,
+  "not_oas_pit": true,
+  "is_trade_signal": false,
+  "uses_regime_classification": false,
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "feature_artifact_path": "data\\lake\\features\\credit_context\\step93_credit_context.jsonl"
+}

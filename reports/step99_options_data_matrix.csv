@@ -1,0 +1,7 @@
+vendor,approx_cost,history_start,greeks,iv_surface,skew,oi_volume,corp_actions,api,license,fit
+CBOE DataShop,high (per-dataset, $100s-$1000s),deep (decades, SPX/VIX),partial (some products),partial,yes (index),yes,exchange-source (good),flat files + some API,strict redistribution,official index options; pricey a la carte
+ORATS,$$ (~$100s-$1k+/mo),~2007+,yes,yes (smoothed),yes,yes,handled,REST API + flat files,commercial,strong IV surface/skew/earnings; solid MVP
+Polygon options,$ (~$29-199/mo),~2014+ (varies),computed,partial,derivable,yes,splits handled (options-adj limited),REST + websocket,commercial,cheapest dev-friendly; good-enough MVP
+Tradier,low/free w/ brokerage,shallow (not archive),real-time,no,realtime only,realtime,broker-source,REST,brokerage TOS,live chains only; NOT historical
+ThetaData,$ (~$80-300/mo),~2012+,yes (historical),yes (EOD/tick),yes,yes,handled,REST/websocket + local,commercial,low-cost historical greeks/IV; strong MVP
+OptionMetrics IvyDB,$$$$ (institutional),1996+,yes (gold standard),yes (full),yes,yes,handled (rigorous),WRDS/flat files,academic/institutional,reference benchmark; too expensive now

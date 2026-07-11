@@ -1,0 +1,10 @@
+instrument_group,instruments,earliest_inception,current_lake_start,binding_for_h09,deeper_source_options,notes
+sector_etfs_original9,"XLK,XLY,XLP,XLE,XLF,XLI,XLB,XLV,XLU",1998-12,2020-01,no,"Tiingo (full history), Stooq CSV, Norgate",original Select Sector SPDRs back to 1998
+sector_etf_real_estate,XLRE,2015-10,2020-01,partial,"Tiingo, Stooq",real estate carved out 2015
+sector_etf_comm_services,XLC,2018-06,2020-01,YES,"Tiingo, Stooq",communication services created 2018-06 -> caps 11-sector breadth
+broad_equity,"SPY,QQQ,RSP",1993/1999/2003,2020-01,no,"Tiingo, Stooq, Norgate",long history available
+credit_duration,"HYG,TLT,SHY",2007/2002/2002,2020-01,no,"Tiingo, Stooq",HYG from 2007 (covers GFC tail)
+commodities,DBC,2006-02,2020-01,no,"Tiingo, Stooq",
+volatility,"VIX,VIX3M",1990/2009,1990/2009,no,"CBOE public (already deep)",VIX3M (ex-VXV) from 2009
+rates_macro,"DGS10,DGS2,SOFR,WALCL,NFCI,T5YIE",1962-2018,2020-01,no,"FRED/ALFRED (already deep, free)",SOFR only from 2018; ALFRED vintage ~3y for OAS
+credit_oas,"BAMLH0A0HYM2,BAMLC0A0CM",1996(obs),2023-06(PIT),no,"FRED latest (non-PIT) or ALFRED (PIT ~3y)",PIT vintage short; not used by H09

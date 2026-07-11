@@ -1,0 +1,41 @@
+{
+  "step": "46A",
+  "decision_date": "2026-06-08",
+  "mvp_provider_recommendation": "Stooq (primary for liquid ETFs/indices) + Tiingo (low-cost upgrade with separated dividends/splits for total-return reconstruction); Yahoo/yfinance cross-check only. All labeled survivorship_free=false.",
+  "robust_provider_recommendation": "Norgate Data (affordable survivorship-free US equities/ETFs + point-in-time index membership + total-return adjustment); CRSP as institutional gold standard if affiliated (WRDS); EODHD or Polygon.io as cloud/API alternatives.",
+  "do_not_use_as_primary": [
+    "Alpaca free/IEX (IEX ~2-3% of consolidated volume, shallow history, no delisted) -> reserve for paper execution",
+    "Yahoo/yfinance (opaque back-adjusted close, non-PIT, no known_at, survivorship bias, restrictive ToS) -> cross-check only",
+    "Nasdaq Data Link free (WIKI EOD equity discontinued 2018; no viable free OHLCV equity)",
+    "Bloomberg/Refinitiv (cost/licensing unrealistic for a solo lab) -> reference only"
+  ],
+  "requires_paid_provider_for_survivorship_free": true,
+  "total_return_rule": "Reconstruct from raw OHLCV + corporate actions; never trust an opaque provider 'adjusted close' as PIT truth. If provider-adjusted is used, tag adjustment_method='provider_adjusted' with documented risk.",
+  "main_risks": [
+    "hidden survivorship bias on free single-name data",
+    "opaque non-PIT adjusted close",
+    "split/dividend double adjustment",
+    "vendor lock-in",
+    "silent historical revisions (mitigated by content_hash)",
+    "license/redistribution (never commit data)",
+    "insufficient history depth (single-regime window)",
+    "subscription cost creep"
+  ],
+  "p1_contract_tables": [
+    "instrument_master",
+    "daily_ohlcv_raw",
+    "corporate_action",
+    "daily_total_return"
+  ],
+  "step46B_ready": true,
+  "step46B_conditions": [
+    "MVP provider configured (Stooq default; Tiingo if key provided), dry-run/no-fetch by default",
+    "universe limited to liquid ETFs/indices and labeled survivorship_free=false",
+    "total-return strategy fixed (reconstruct from raw+actions or tag provider_adjusted+caveat)",
+    "known_at policy defined per dataset",
+    "data lake created and gitignored (/data/, *.parquet, *.db, *.sqlite, *.duckdb)",
+    "provider adapter abstracted under data layer; no research/execution import",
+    "source + dataset_snapshot recorded in a temporary test registry; no registry.sqlite committed",
+    "offline tests pass and git status stays clean (no market data committed)"
+  ]
+}

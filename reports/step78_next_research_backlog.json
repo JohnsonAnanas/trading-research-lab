@@ -1,0 +1,41 @@
+{
+  "step": "78",
+  "as_of": "2026-06-09",
+  "historical_map": {
+    "n_days": 1616, "date_range": ["2020-01-02", "2026-06-08"],
+    "lookahead_fail": 0,
+    "regime_distribution_top": {"sideways_choppy": 48.5, "inflation_commodity": 18.9,
+      "broadening_cyclical": 8.5, "recession": 8.5, "growth_risk_on": 7.4, "volatility_shock": 4.5},
+    "never_triggered": ["credit_stress", "deleveraging", "recovery"],
+    "low_confidence_rate_pct": 49.8,
+    "ready_for_observation": true,
+    "ready_for_strategy": false
+  },
+  "key_findings": [
+    "COVID 2020 volatility_shock captured; AI/growth 2023-2024 leadership visible",
+    "rates_stress under-detected (2022 classified sideways)",
+    "UNIT BUG: credit OAS thresholds in bps but ALFRED data in percent -> credit_stress/recovery/deleveraging impossible",
+    "sideways_choppy ~48.5% (fallback) and ~50% low confidence"
+  ],
+  "next_research_backlog": [
+    {"id": 1, "priority": "P1", "title": "Fix credit OAS unit mismatch (bps vs percent)",
+     "detail": "Monitor credit thresholds assume bps; ALFRED OAS is percent. Correct units/thresholds so credit_stress/recovery/deleveraging can trigger. This is a correctness fix, NOT performance calibration.", "no_trade": true},
+    {"id": 2, "priority": "P2", "title": "Revisit rates_stress / growth_risk_on definitions",
+     "detail": "Diagnose (not optimize) why rates 2022 maps to sideways and growth needs VIX<15; consider gradual-rate-rise and vol-band definitions, validated against episodes, not PnL.", "no_trade": true},
+    {"id": 3, "priority": "P2", "title": "Real PIT known_at policy",
+     "detail": "Replace D+1 MVP gate with close+publication-lag per series; add trading-calendar awareness.", "no_trade": true},
+    {"id": 4, "priority": "P3", "title": "Extend credit context history",
+     "detail": "HY/IG OAS PIT only ~3y; add HYG/TLT proxy (PIT-clean) or FRED-latest OAS labelled non-PIT as context, never silent fallback.", "no_trade": true},
+    {"id": 5, "priority": "P3", "title": "Re-run historical map after fixes",
+     "detail": "Regenerate timeline/event-validation/diagnostics after unit/threshold corrections to re-check episode plausibility. Still read-only, no optimization.", "no_trade": true}
+  ],
+  "do_not_do_now": [
+    "build a strategy / emit signals / size positions / allocate",
+    "backtest or attribute PnL",
+    "calibrate thresholds to maximize performance",
+    "treat any regime label as actionable",
+    "silently substitute non-PIT data into the PIT layer",
+    "touch legacy / re-enable execution"
+  ],
+  "uses_strategy": false, "uses_backtest": false, "is_trade_signal": false
+}

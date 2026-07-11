@@ -1,0 +1,141 @@
+{
+  "plan_id": "plan_macro_first_fetch_v0",
+  "executed": true,
+  "all_succeeded": false,
+  "started_at": "2026-06-09T11:41:24.656221+00:00",
+  "finished_at": "2026-06-09T11:41:25.495348+00:00",
+  "lake_root": "data/lake",
+  "registry_path": "data/registry.sqlite",
+  "requests_attempted": [
+    "WALCL",
+    "RRPONTSYD",
+    "WTREGEN",
+    "NFCI",
+    "BAMLH0A0HYM2",
+    "BAMLC0A0CM",
+    "T5YIE",
+    "DGS10",
+    "DGS2",
+    "SOFR"
+  ],
+  "requests_succeeded": [
+    "DGS10",
+    "DGS2",
+    "SOFR"
+  ],
+  "requests_failed": [
+    "WALCL",
+    "RRPONTSYD",
+    "WTREGEN",
+    "NFCI",
+    "BAMLH0A0HYM2",
+    "BAMLC0A0CM",
+    "T5YIE"
+  ],
+  "requests_skipped": [
+    "VIX",
+    "VIX3M"
+  ],
+  "series": [
+    {
+      "series_id": "WALCL",
+      "provider": "alfred",
+      "status": "failed",
+      "error": "WALCL: ALFRED vintage requires FRED_API_KEY (not set) - reported MISSING; NO fallback to FRED latest (would poison PIT layer)"
+    },
+    {
+      "series_id": "RRPONTSYD",
+      "provider": "alfred",
+      "status": "failed",
+      "error": "RRPONTSYD: ALFRED vintage requires FRED_API_KEY (not set) - reported MISSING; NO fallback to FRED latest (would poison PIT layer)"
+    },
+    {
+      "series_id": "WTREGEN",
+      "provider": "alfred",
+      "status": "failed",
+      "error": "WTREGEN: ALFRED vintage requires FRED_API_KEY (not set) - reported MISSING; NO fallback to FRED latest (would poison PIT layer)"
+    },
+    {
+      "series_id": "NFCI",
+      "provider": "alfred",
+      "status": "failed",
+      "error": "NFCI: ALFRED vintage requires FRED_API_KEY (not set) - reported MISSING; NO fallback to FRED latest (would poison PIT layer)"
+    },
+    {
+      "series_id": "BAMLH0A0HYM2",
+      "provider": "alfred",
+      "status": "failed",
+      "error": "BAMLH0A0HYM2: ALFRED vintage requires FRED_API_KEY (not set) - reported MISSING; NO fallback to FRED latest (would poison PIT layer)"
+    },
+    {
+      "series_id": "BAMLC0A0CM",
+      "provider": "alfred",
+      "status": "failed",
+      "error": "BAMLC0A0CM: ALFRED vintage requires FRED_API_KEY (not set) - reported MISSING; NO fallback to FRED latest (would poison PIT layer)"
+    },
+    {
+      "series_id": "T5YIE",
+      "provider": "alfred",
+      "status": "failed",
+      "error": "T5YIE: ALFRED vintage requires FRED_API_KEY (not set) - reported MISSING; NO fallback to FRED latest (would poison PIT layer)"
+    },
+    {
+      "series_id": "DGS10",
+      "provider": "fred",
+      "status": "ok",
+      "snapshot_id": "snap_fred_dgs10_a384a3bb1e15",
+      "content_hash": "a384a3bb1e15b4d87a22962225525916dadf5e98ac3124f733f09f3290d14926",
+      "row_count": 1608,
+      "min_date": "2020-01-02",
+      "max_date": "2026-06-05",
+      "realtime_start_min": null,
+      "realtime_end_max": null,
+      "vintage_required": false,
+      "lake_path": "data\\lake\\macro\\fred\\DGS10\\snap_fred_dgs10_a384a3bb1e15\\part.jsonl"
+    },
+    {
+      "series_id": "DGS2",
+      "provider": "fred",
+      "status": "ok",
+      "snapshot_id": "snap_fred_dgs2_8db9cfcd1427",
+      "content_hash": "8db9cfcd1427fdd13839d676c2c1bb236c9fcc05e5bbef8f344a5749a8b4bab5",
+      "row_count": 1608,
+      "min_date": "2020-01-02",
+      "max_date": "2026-06-05",
+      "realtime_start_min": null,
+      "realtime_end_max": null,
+      "vintage_required": false,
+      "lake_path": "data\\lake\\macro\\fred\\DGS2\\snap_fred_dgs2_8db9cfcd1427\\part.jsonl"
+    },
+    {
+      "series_id": "SOFR",
+      "provider": "fred",
+      "status": "ok",
+      "snapshot_id": "snap_fred_sofr_34593d5e7bb2",
+      "content_hash": "34593d5e7bb2d9f7416ba522fad6d3e4317798a3dc2d8a973c5c84cd3a01eaa3",
+      "row_count": 1605,
+      "min_date": "2020-01-02",
+      "max_date": "2026-06-05",
+      "realtime_start_min": null,
+      "realtime_end_max": null,
+      "vintage_required": false,
+      "lake_path": "data\\lake\\macro\\fred\\SOFR\\snap_fred_sofr_34593d5e7bb2\\part.jsonl"
+    },
+    {
+      "series_id": "VIX",
+      "provider": "cboe",
+      "status": "planned_not_executed",
+      "reason": "CBOE access uncertain; not fetched in Step 64"
+    },
+    {
+      "series_id": "VIX3M",
+      "provider": "cboe",
+      "status": "planned_not_executed",
+      "reason": "CBOE access uncertain; not fetched in Step 64"
+    }
+  ],
+  "no_fred_fallback_for_alfred": true,
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "is_trade_signal": false
+}

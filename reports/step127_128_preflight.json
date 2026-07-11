@@ -1,0 +1,96 @@
+{
+  "dry_run": {
+    "step": "127",
+    "dry_run": true,
+    "returns_computed": false,
+    "known_at_mode": "strict_market_calendar",
+    "lookahead_fail": 0,
+    "n_dates": 1616,
+    "per_split": {
+      "train_design": {
+        "n_dates": 880,
+        "n_h09_active": 67
+      },
+      "validation": {
+        "n_dates": 378,
+        "n_h09_active": 14
+      },
+      "oos_holdout": {
+        "n_dates": 358,
+        "n_h09_active": 13
+      }
+    },
+    "n_h09_active_total": 94,
+    "h09_active_pct": 5.82,
+    "feature_availability": {
+      "tech_vs_market_63d": true,
+      "sector_breadth_positive_63d": true,
+      "sector_dispersion_63d": true
+    },
+    "all_h09_features_present": true,
+    "benchmarks_frozen": [
+      "spy_buy_hold",
+      "qqq_buy_hold",
+      "ew_sector_basket",
+      "naive_growth_risk_on"
+    ],
+    "cost_model": {
+      "fee_bps": 1.0,
+      "slippage_bps": 3.0,
+      "stress_slippage_bps": 25.0,
+      "band": "liquid large-cap ETF 1-5 bps normal; stress caveat wide",
+      "turnover_penalty": "cost is linear in turnover",
+      "optimised": false,
+      "is_trade_signal": false
+    },
+    "is_trade_signal": false,
+    "uses_pnl": false
+  },
+  "preflight": {
+    "step": "128",
+    "verdict": "PASS",
+    "n_fail": 0,
+    "n_warn": 0,
+    "checks": {
+      "pit_strict": {
+        "status": "PASS",
+        "detail": "known_at_mode=strict_market_calendar"
+      },
+      "no_lookahead": {
+        "status": "PASS",
+        "detail": "lookahead_fail=0"
+      },
+      "cost_model_present": {
+        "status": "PASS",
+        "detail": "cost model v0 present and non-optimised"
+      },
+      "benchmarks_frozen": {
+        "status": "PASS",
+        "detail": "4 benchmarks"
+      },
+      "split_frozen_oos_reserved": {
+        "status": "PASS",
+        "detail": "oos_holdout 2025-2026 reserved"
+      },
+      "h09_features_present": {
+        "status": "PASS",
+        "detail": "{'tech_vs_market_63d': True, 'sector_breadth_positive_63d': True, 'sector_dispersion_63d': True}"
+      },
+      "returns_not_computed": {
+        "status": "PASS",
+        "detail": "dry-run computes no returns (correct)"
+      },
+      "oos_active_sufficient": {
+        "status": "PASS",
+        "detail": "13 H09-active days in OOS holdout (>= 10 wanted)"
+      },
+      "deflated_sharpe_plan": {
+        "status": "PASS",
+        "detail": "single authorized test (H09), deflated-Sharpe plan documented"
+      }
+    },
+    "go_allowed": true,
+    "is_trade_signal": false,
+    "uses_pnl": false
+  }
+}

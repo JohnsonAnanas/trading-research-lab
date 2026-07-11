@@ -1,0 +1,125 @@
+{
+  "step": "90",
+  "overall_status": "WARN",
+  "n_checks": 16,
+  "n_fail": 0,
+  "n_pass": 16,
+  "checks": [
+    {
+      "feature_id": "sector_dispersion_63d",
+      "status": "PASS",
+      "manual": 0.08377535,
+      "step89": 0.08377535,
+      "delta": 9.796513600335288e-11
+    },
+    {
+      "feature_id": "sector_breadth_positive_63d",
+      "status": "PASS",
+      "manual": 0.72727273,
+      "step89": 0.727273,
+      "delta": 2.727272726543717e-07
+    },
+    {
+      "feature_id": "cyclical_vs_defensive_63d",
+      "status": "PASS",
+      "manual": 0.05469648,
+      "step89": 0.05469648,
+      "delta": 3.820107390140048e-09
+    },
+    {
+      "feature_id": "tech_vs_market_63d",
+      "status": "PASS",
+      "manual": 0.18001643,
+      "step89": 0.18001643,
+      "delta": 2.3340878674282806e-09
+    },
+    {
+      "feature_id": "energy_commodity_confirmation",
+      "status": "PASS",
+      "manual": 1.0,
+      "step89": 1.0,
+      "delta": 0.0
+    },
+    {
+      "feature_id": "xlk_return_63d",
+      "status": "PASS",
+      "manual": 0.27252665,
+      "step89": 0.27252665,
+      "delta": 3.2997581334015536e-09
+    },
+    {
+      "feature_id": "xly_return_63d",
+      "status": "PASS",
+      "manual": 0.00366333,
+      "step89": 0.00366333,
+      "delta": 2.745759074100629e-09
+    },
+    {
+      "feature_id": "xlc_return_63d",
+      "status": "PASS",
+      "manual": -0.05054976,
+      "step89": -0.05054976,
+      "delta": 3.3633273666122676e-09
+    },
+    {
+      "feature_id": "xlf_return_63d",
+      "status": "PASS",
+      "manual": 0.03363786,
+      "step89": 0.03363786,
+      "delta": 4.0210145213492865e-09
+    },
+    {
+      "feature_id": "xli_return_63d",
+      "status": "PASS",
+      "manual": 0.02464381,
+      "step89": 0.02464381,
+      "delta": 3.689198398160176e-09
+    },
+    {
+      "feature_id": "xle_return_63d",
+      "status": "PASS",
+      "manual": 0.0192583,
+      "step89": 0.0192583,
+      "delta": 1.7277429938122868e-09
+    },
+    {
+      "feature_id": "xlp_return_63d",
+      "status": "PASS",
+      "manual": -0.02765807,
+      "step89": -0.02765807,
+      "delta": 1.60378256161553e-09
+    },
+    {
+      "feature_id": "xlu_return_63d",
+      "status": "PASS",
+      "manual": -0.05248762,
+      "step89": -0.05248762,
+      "delta": 3.55123416784231e-10
+    },
+    {
+      "feature_id": "xlv_return_63d",
+      "status": "PASS",
+      "manual": 0.00202807,
+      "step89": 0.00202807,
+      "delta": 3.4908647561157635e-09
+    },
+    {
+      "feature_id": "xlre_return_63d",
+      "status": "PASS",
+      "manual": 0.0413348,
+      "step89": 0.0413348,
+      "delta": 3.0907341824759627e-09
+    },
+    {
+      "feature_id": "xlb_return_63d",
+      "status": "PASS",
+      "manual": 0.01532521,
+      "step89": 0.01532521,
+      "delta": 2.1135939994726405e-09
+    }
+  ],
+  "caveat": "non-PIT (known_at=fetch time D+1 MVP)",
+  "no_lookahead": true,
+  "no_signal": true,
+  "no_strategy": true
+}

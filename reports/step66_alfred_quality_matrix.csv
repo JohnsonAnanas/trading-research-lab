@@ -1,0 +1,8 @@
+series_id,status,row_count,min_date,max_date,realtime_start_min,realtime_start_max,realtime_end_min,realtime_end_max,duplicate_vintage_key_count,missing_value_count,n_distinct_vintages,n_dates_with_multiple_vintages,latest_vintage_freshness_days,realtime_fields_present,content_hash_present,no_fred_fallback
+BAMLC0A0CM,WARN,784,2023-06-09,2026-06-05,2023-06-09,2026-06-05,2026-06-09,2026-06-09,0,0,783,0,0,True,True,True
+BAMLH0A0HYM2,WARN,785,2023-06-09,2026-06-05,2023-06-09,2026-06-05,2026-06-09,2026-06-09,0,0,785,0,0,True,True,True
+NFCI,PASS,54113,2020-01-03,2026-05-29,2020-01-08,2026-06-03,2020-01-22,2026-06-09,0,0,333,334,0,True,True,True
+RRPONTSYD,PASS,1611,2020-01-02,2026-06-08,2020-01-02,2026-06-08,2020-03-03,2026-06-09,0,0,1598,2,0,True,True,True
+T5YIE,PASS,1611,2020-01-02,2026-06-08,2020-01-03,2026-06-08,2020-03-25,2026-06-09,0,0,1596,2,0,True,True,True
+WALCL,WARN,336,2020-01-01,2026-06-03,2020-01-02,2026-06-04,2026-06-09,2026-06-09,0,0,336,0,0,True,True,True
+WTREGEN,PASS,642,2020-01-01,2026-06-03,2020-01-02,2026-06-04,2025-11-12,2026-06-09,0,0,335,306,0,True,True,True

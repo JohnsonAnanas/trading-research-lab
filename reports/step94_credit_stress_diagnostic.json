@@ -1,0 +1,41 @@
+{
+  "windows": [
+    {
+      "window": "COVID_2020",
+      "start": "2020-02-19",
+      "end": "2020-03-31",
+      "n_days": 30,
+      "oas_pit_available": false,
+      "oas_min": null,
+      "oas_max": null,
+      "hyg_drawdown_min": -0.2239,
+      "hyg_tlt_rel63_min": null,
+      "hyg_vs_shy_min": null
+    },
+    {
+      "window": "rates_2022",
+      "start": "2022-01-01",
+      "end": "2022-10-31",
+      "n_days": 209,
+      "oas_pit_available": false,
+      "oas_min": null,
+      "oas_max": null,
+      "hyg_drawdown_min": -0.1956,
+      "hyg_tlt_rel63_min": -0.0337,
+      "hyg_vs_shy_min": -0.1096
+    },
+    {
+      "window": "banking_2023",
+      "start": "2023-03-08",
+      "end": "2023-03-31",
+      "n_days": 18,
+      "oas_pit_available": false,
+      "oas_min": null,
+      "oas_max": null,
+      "hyg_drawdown_min": -0.174,
+      "hyg_tlt_rel63_min": -0.0442,
+      "hyg_vs_shy_min": -0.0402
+    }
+  ],
+  "note": "OAS PIT only 2023-06+; proxy (HYG drawdown / HYG-TLT) is price-based 2020+"
+}

@@ -1,0 +1,33 @@
+{
+  "step": "49-52",
+  "title": "Synthetic Research Pipeline v0",
+  "uses_real_data": false,
+  "uses_network": false,
+  "is_trade_signal": false,
+  "n_regimes": 13,
+  "n_active_regimes": 11,
+  "n_scenarios": 13,
+  "n_calculators": 9,
+  "n_no_lookahead_checks": 5,
+  "validation_passed": true,
+  "all_scenarios_classified_correctly": true,
+  "regime_monitor_feature_set": "fs_regime_monitor_v0",
+  "registry_rows_written": [
+    "source(synthetic_source)",
+    "dataset_snapshot(snap_synthetic_regime_test)",
+    "feature_set(fs_regime_monitor_v0)",
+    "thesis",
+    "hypothesis",
+    "experiment",
+    "artifact"
+  ],
+  "tests": 298,
+  "tests_skipped": 7,
+  "not_implemented_yet": [
+    "real market data ingestion / network fetch",
+    "any trading strategy, signal, order or execution",
+    "backtest engine",
+    "calibrated regime thresholds (current ones are illustrative)",
+    "persistence beyond caller-provided tempfile registry"
+  ]
+}

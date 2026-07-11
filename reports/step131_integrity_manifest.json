@@ -1,0 +1,66 @@
+{
+  "run_id": "b115b88834a4",
+  "hypothesis": "H09",
+  "preregistered_spec_hash": "ac03fa199f4e3f4b",
+  "split_hash": "66f7e9d68d804ee9",
+  "benchmark_hash": "3eb0198692110b98",
+  "cost_model_hash": "fdd70262bb4ee5bb",
+  "panel_snapshot": {
+    "n_dates": 1616,
+    "date_max": "2026-06-08",
+    "known_at_mode": "strict_market_calendar"
+  },
+  "frozen_values": {
+    "hypothesis": "H09",
+    "tech_min": 0.05,
+    "breadth_max": 0.5,
+    "dispersion_max": 0.12,
+    "excluded_regimes": [
+      "volatility_shock",
+      "recession",
+      "credit_stress",
+      "deleveraging",
+      "liquidity_stress"
+    ],
+    "horizon_trading_days": 21,
+    "required_features": [
+      "tech_vs_market_63d",
+      "sector_breadth_positive_63d",
+      "sector_dispersion_63d"
+    ],
+    "kill_conditions": [
+      "H09-active days occur on < 0.5% of the sample (too rare to test)",
+      "H09-active state is indistinguishable from growth_risk_on (no added information)",
+      "at the test, H09-active periods show NO different forward behaviour vs the frozen benchmarks (net of costs, on the OOS holdout, deflated)"
+    ],
+    "frozen": true,
+    "is_trade_signal": false
+  },
+  "splits": [
+    [
+      "train_design",
+      "2020-01-02",
+      "2023-06-30"
+    ],
+    [
+      "validation",
+      "2023-07-01",
+      "2024-12-31"
+    ],
+    [
+      "oos_holdout",
+      "2025-01-01",
+      "2026-06-08"
+    ]
+  ],
+  "benchmarks": [
+    "spy_buy_hold",
+    "qqq_buy_hold",
+    "ew_sector_basket",
+    "naive_growth_risk_on"
+  ],
+  "roundtrip_cost": 0.0008,
+  "is_trade_signal": false,
+  "retuned": false,
+  "single_test": true
+}

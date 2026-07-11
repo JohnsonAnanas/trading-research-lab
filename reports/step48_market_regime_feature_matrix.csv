@@ -1,0 +1,42 @@
+regime,feature_family,feature_id,signal_role,expected_direction,source_dataset,frequency,pit_requirement,false_signal_risk,priority,notes
+growth_risk_on,price_trend,spy_price_above_sma200,confirm,true,stooq_ohlcv_mvp:SPY,daily,close_plus_lag,low,P1,broad-market uptrend filter
+growth_risk_on,price_trend,qqq_return_63d,confirm,positive,stooq_ohlcv_mvp:QQQ,daily,close_plus_lag,low,P1,growth momentum positive
+growth_risk_on,leadership,qqq_spy_relative_63d,confirm,positive,stooq_ohlcv_mvp:QQQ+SPY,daily,close_plus_lag,medium,P1,growth leading
+growth_risk_on,risk_appetite,hyg_tlt_relative_63d,confirm,positive,stooq_ohlcv_mvp:HYG+TLT,daily,close_plus_lag,medium,P1,credit risk appetite on
+growth_risk_on,volatility,vix_level,filter,low,cboe_vix_reference:VIX,daily,close_plus_lag,medium,P2,low vol confirms calm
+growth_risk_on,credit,hy_oas_level,filter,low,alfred_macro_vintage:BAMLH0A0HYM2,daily,vintage_required,medium,P2,tight credit confirms
+broadening_cyclical,leadership,qqq_spy_relative_63d,precursor,falling,stooq_ohlcv_mvp:QQQ+SPY,daily,close_plus_lag,high,P2,growth leadership fading
+broadening_cyclical,breadth,rsp_spy_relative_63d,confirm,rising,stooq_ohlcv_mvp:RSP+SPY,daily,close_plus_lag,medium,P2,equal-weight outperforms = broadening
+broadening_cyclical,breadth,sector_dispersion_63d,confirm,rising,stooq_ohlcv_mvp:sectors,daily,close_plus_lag,high,P3,rotation widens dispersion (proposed feature)
+inflation_commodity,inflation,breakeven_5y,confirm,rising,fred_macro_latest:T5YIE,daily,close_plus_lag,medium,P2,inflation expectations up
+inflation_commodity,inflation,breakeven_5y_change_63d,precursor,rising,fred_macro_latest:T5YIE,daily,close_plus_lag,medium,P2,inflation momentum
+inflation_commodity,inflation,commodity_return_63d,confirm,positive,stooq_ohlcv_mvp:DBC,daily,close_plus_lag,medium,P2,commodity price action confirms
+inflation_commodity,rates,dgs10_change_20d,confirm,rising,fred_macro_latest:DGS10,daily,close_plus_lag,medium,P2,nominal rates rise with inflation
+rates_stress,rates,dgs10_level,confirm,high,fred_macro_latest:DGS10,daily,close_plus_lag,low,P1,high long rates
+rates_stress,rates,dgs10_change_20d,precursor,rising,fred_macro_latest:DGS10,daily,close_plus_lag,medium,P1,rapid rate rise
+rates_stress,rates,yield_curve_10y_2y,transition,falling,fred_macro_latest:DGS10+DGS2,daily,close_plus_lag,medium,P1,flattening under tightening
+rates_stress,volatility,vix_level,filter,rising,cboe_vix_reference:VIX,daily,close_plus_lag,medium,P2,equity stress accompanies rates stress
+credit_stress,credit,hy_oas_level,confirm,high,alfred_macro_vintage:BAMLH0A0HYM2,daily,vintage_required,medium,P1,wide HY spreads
+credit_stress,credit,hy_oas_change_20d,precursor,rising,alfred_macro_vintage:BAMLH0A0HYM2,daily,vintage_required,high,P1,leading credit-stress signal
+credit_stress,credit,ig_oas_change_20d,precursor,rising,alfred_macro_vintage:BAMLC0A0CM,daily,vintage_required,medium,P2,IG widening confirms breadth of stress
+credit_stress,volatility,vix_change_20d,confirm,rising,cboe_vix_reference:VIX,daily,close_plus_lag,medium,P2,vol rising with credit
+credit_stress,liquidity,financial_conditions_nfci,confirm,rising,alfred_macro_vintage:NFCI,weekly,vintage_required,medium,P2,conditions tightening
+liquidity_stress,liquidity,net_liquidity_walcl_rrp_tga,confirm,falling,alfred_macro_vintage:WALCL+RRP+TGA,weekly,vintage_required,high,P1,net liquidity draining
+liquidity_stress,liquidity,net_liquidity_change_4w,precursor,falling,alfred_macro_vintage:WALCL+RRP+TGA,weekly,vintage_required,high,P1,liquidity impulse negative
+liquidity_stress,liquidity,sofr_level,precursor,rising,fred_macro_latest:SOFR,daily,close_plus_lag,medium,P2,funding stress
+liquidity_stress,rates,yield_curve_10y_2y,filter,falling,fred_macro_latest:DGS10+DGS2,daily,close_plus_lag,medium,P2,curve context
+liquidity_stress,credit,hy_oas_change_20d,confirm,rising,alfred_macro_vintage:BAMLH0A0HYM2,daily,vintage_required,high,P2,credit co-moves in squeezes
+volatility_shock,volatility,vix_level,confirm,high,cboe_vix_reference:VIX,daily,close_plus_lag,medium,P1,VIX spike
+volatility_shock,volatility,vix_term_structure_slope,precursor,falling,cboe_vix_reference:VIX+VIX3M,daily,close_plus_lag,high,P1,backwardation = acute stress
+volatility_shock,volatility,vix_change_20d,confirm,rising,cboe_vix_reference:VIX,daily,close_plus_lag,medium,P1,vol acceleration
+volatility_shock,risk_appetite,shy_spy_relative_63d,confirm,rising,stooq_ohlcv_mvp:SHY+SPY,daily,close_plus_lag,medium,P2,flight to safety
+recession,rates,yield_curve_10y_2y,precursor,negative,fred_macro_latest:DGS10+DGS2,daily,close_plus_lag,high,P1,inversion leads recession (long lag)
+recession,credit,hy_oas_level,confirm,high,alfred_macro_vintage:BAMLH0A0HYM2,daily,vintage_required,medium,P1,credit stress confirms
+recession,price_trend,spy_price_above_sma200,confirm,false,stooq_ohlcv_mvp:SPY,daily,close_plus_lag,medium,P2,broad downtrend
+recession,risk_appetite,shy_spy_relative_63d,confirm,rising,stooq_ohlcv_mvp:SHY+SPY,daily,close_plus_lag,medium,P2,defensive leadership
+recovery,rates,yield_curve_10y_2y,precursor,steepening,fred_macro_latest:DGS10+DGS2,daily,close_plus_lag,medium,P1,bull steepening
+recovery,credit,hy_oas_change_20d,confirm,falling,alfred_macro_vintage:BAMLH0A0HYM2,daily,vintage_required,medium,P1,credit healing
+recovery,breadth,rsp_spy_relative_63d,confirm,rising,stooq_ohlcv_mvp:RSP+SPY,daily,close_plus_lag,medium,P2,breadth rebounding
+recovery,price_trend,spy_return_63d,confirm,positive,stooq_ohlcv_mvp:SPY,daily,close_plus_lag,medium,P2,price recovering
+cross_regime,data_quality,source_freshness_lag_days,filter,low,dataset_snapshot:metadata,daily,pit_required,high,P1,stale data blocks the regime call
+cross_regime,data_quality,missing_feature_count,filter,low,feature_store:state,daily,pit_required,high,P1,low confidence when inputs missing

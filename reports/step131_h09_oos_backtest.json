@@ -1,0 +1,122 @@
+{
+  "step": "131",
+  "run_id": "b115b88834a4",
+  "hypothesis": "H09",
+  "oos_only": true,
+  "oos_bounds": [
+    "2025-01-01",
+    "2026-06-08"
+  ],
+  "n_oos_dates": 358,
+  "n_h09_active_oos": 13,
+  "n_h09_active_used": 0,
+  "horizon_trading_days": 21,
+  "roundtrip_cost": 0.0008,
+  "episodes": 3,
+  "cost_drag": 0.0024,
+  "instruments": {
+    "SPY": {
+      "active_net": {
+        "n": 0,
+        "mean": null,
+        "stdev": null,
+        "median": null,
+        "sharpe": null
+      },
+      "unconditional": {
+        "n": 336,
+        "mean": 0.013956,
+        "stdev": 0.044894,
+        "median": 0.016393,
+        "sharpe": 0.3109
+      },
+      "excess_active_minus_uncond": null,
+      "hit_rate_below_uncond_median": null,
+      "roundtrip_cost": 0.0008
+    },
+    "QQQ": {
+      "active_net": {
+        "n": 0,
+        "mean": null,
+        "stdev": null,
+        "median": null,
+        "sharpe": null
+      },
+      "unconditional": {
+        "n": 336,
+        "mean": 0.020562,
+        "stdev": 0.060865,
+        "median": 0.015624,
+        "sharpe": 0.3378
+      },
+      "excess_active_minus_uncond": null,
+      "hit_rate_below_uncond_median": null,
+      "roundtrip_cost": 0.0008
+    },
+    "ew_sector_basket": {
+      "active_net": {
+        "n": 0,
+        "mean": null,
+        "stdev": null,
+        "median": null,
+        "sharpe": null
+      },
+      "unconditional": {
+        "n": 336,
+        "mean": -0.007814,
+        "stdev": 0.074689,
+        "median": 0.015381,
+        "sharpe": -0.1046
+      },
+      "excess_active_minus_uncond": null,
+      "hit_rate_below_uncond_median": null,
+      "roundtrip_cost": 0.0008
+    }
+  },
+  "naive_growth_risk_on": {
+    "n": 138,
+    "mean": 0.013307,
+    "stdev": 0.03277,
+    "median": 0.019116,
+    "sharpe": 0.4061
+  },
+  "excess_active_minus_buyhold": {
+    "SPY": null,
+    "QQQ": null,
+    "ew_sector_basket": null
+  },
+  "hit_rate_below_uncond_median_SPY": null,
+  "statistical_power": "LOW",
+  "result_can_prove_edge": false,
+  "status": "NEEDS_MORE_OOS",
+  "promote_possible": false,
+  "strategy_ready": false,
+  "deflated_sharpe_plan": {
+    "hypotheses_considered": 20,
+    "survivors": 13,
+    "backtests_run_so_far": 0,
+    "authorized_tests_now": 1,
+    "authorized_hypothesis": "H09",
+    "correction": "deflated_sharpe_ratio_lopez_de_prado",
+    "min_deflated_sharpe_gt": 0.0,
+    "rationale": [
+      "Only H09 is authorized now: it is the single PIT_READY hypothesis chosen pre-result (Step 119); testing all survivors would be multiple-testing abuse.",
+      "Trial count (hypotheses_considered) feeds the deflation: the more we looked, the higher the bar a single result must clear.",
+      "Verdict is on the OOS holdout with a DEFLATED Sharpe > threshold AND beating the frozen benchmarks net of costs \u2014 not raw in-sample numbers.",
+      "Sharpe is NOT computed in this pack; this is the plan only."
+    ],
+    "sharpe_computed_here": false
+  },
+  "significance": "NOT_ESTABLISHED (n=0 active OOS, overlapping 21d windows, 20 trials)",
+  "anti_leak": {
+    "known_at_mode": "strict_market_calendar",
+    "panel_lookahead_fail": 0,
+    "entry_strictly_after_decision": true,
+    "sample_decision_date": "2026-05-13",
+    "sample_entry_after_decision": "2026-05-14",
+    "horizon_trading_days": 21
+  },
+  "is_trade_signal": false,
+  "uses_capital": false,
+  "is_strategy": false
+}

@@ -1,0 +1,43 @@
+{
+  "step": "92",
+  "as_of": "2026-06-09",
+  "monitor_version": "v3",
+  "map_v1_v2_v3": {
+    "no_clear_signal_pct": [null, 42.3, 26.6],
+    "true_sideways_pct": [null, 3.0, 1.7],
+    "growth_risk_on_pct": [2.0, 7.2, 19.9],
+    "rates_stress_pct": [0.6, 5.4, 4.7],
+    "broadening_cyclical_pct": [8.5, 8.5, 13.5],
+    "low_confidence_pct": [54.3, 53.0, 48.0]
+  },
+  "key_findings": [
+    "no_clear_signal separated from true sideways; old 53% sideways was mostly 'don't know'",
+    "sector breadth cut no_clear_signal 42%->27% and made 2022 + AI-2023/24 windows plausible",
+    "rates persistent-drift definition captures gradual 2022 rate rise",
+    "growth vol-band (VIX<20) + tech_vs_market breadth surfaces the AI bull"
+  ],
+  "weak_regimes": {
+    "credit_stress": "OAS history ~3y, starts after Mar-2023, never >500bps in window (data, not threshold)",
+    "deleveraging": "strict combo + 2022 drawdown outside OAS coverage",
+    "recovery": "squeezed by more-specific growth/broadening",
+    "reflation_2021": "taxonomy gap: no distinct early-cycle reflation regime"
+  },
+  "ready_for_daily_observation_v1": true,
+  "ready_for_strategy": false,
+  "next_data_recommendation": {
+    "highest_value": "options / vol surface (skew, term structure, put/call, dealer gamma)",
+    "why": "direct precursors for the weakest stress regimes (volatility_shock, deleveraging) and bubble; Step-47 blueprint flags gamma/skew",
+    "caveat": "paid/complex source (CBOE/ORATS/Polygon options) — needs GO/budget",
+    "cheaper_prerequisite": "extend credit context (HYG/TLT proxy already available, or FRED-latest OAS labelled non-PIT)",
+    "deprioritized": ["flows (noisy/lagged)", "earnings (slow, P3)", "fundamentals (valuation context, slow)"]
+  },
+  "do_not_do_now": [
+    "build a strategy / emit signals / size positions / allocate",
+    "backtest or attribute PnL",
+    "calibrate thresholds to maximize performance",
+    "treat any regime label as actionable",
+    "silently substitute non-PIT data into the PIT layer",
+    "touch legacy / re-enable execution"
+  ],
+  "uses_strategy": false, "uses_backtest": false, "is_trade_signal": false
+}

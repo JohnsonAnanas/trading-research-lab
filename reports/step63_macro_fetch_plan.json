@@ -1,0 +1,350 @@
+{
+  "plan_id": "plan_macro_first_fetch_v0",
+  "requests": [
+    {
+      "request_id": "req_alfred_walcl_v0",
+      "provider": "alfred",
+      "source_id": "alfred_macro_vintage",
+      "series_id": "WALCL",
+      "feature_ids": [
+        "net_liquidity_walcl_rrp_tga",
+        "net_liquidity_change_4w"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "weekly",
+      "vintage_required": true,
+      "point_in_time_support": true,
+      "revision_sensitive": true,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "alfred_vintage_known_at_release_time",
+      "caveats": [
+        "Revisable series — must be sourced from ALFRED vintages (known_at = release time); never FRED latest, to stay point-in-time safe."
+      ],
+      "metadata": {
+        "acquisition": "ALFRED vintages (PIT)",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_alfred_rrpontsyd_v0",
+      "provider": "alfred",
+      "source_id": "alfred_macro_vintage",
+      "series_id": "RRPONTSYD",
+      "feature_ids": [
+        "net_liquidity_walcl_rrp_tga",
+        "net_liquidity_change_4w"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "vintage_required": true,
+      "point_in_time_support": true,
+      "revision_sensitive": true,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "alfred_vintage_known_at_release_time",
+      "caveats": [
+        "Revisable series — must be sourced from ALFRED vintages (known_at = release time); never FRED latest, to stay point-in-time safe."
+      ],
+      "metadata": {
+        "acquisition": "ALFRED vintages (PIT)",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_alfred_wtregen_v0",
+      "provider": "alfred",
+      "source_id": "alfred_macro_vintage",
+      "series_id": "WTREGEN",
+      "feature_ids": [
+        "net_liquidity_walcl_rrp_tga",
+        "net_liquidity_change_4w"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "weekly",
+      "vintage_required": true,
+      "point_in_time_support": true,
+      "revision_sensitive": true,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "alfred_vintage_known_at_release_time",
+      "caveats": [
+        "Revisable series — must be sourced from ALFRED vintages (known_at = release time); never FRED latest, to stay point-in-time safe."
+      ],
+      "metadata": {
+        "acquisition": "ALFRED vintages (PIT)",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_alfred_nfci_v0",
+      "provider": "alfred",
+      "source_id": "alfred_macro_vintage",
+      "series_id": "NFCI",
+      "feature_ids": [
+        "financial_conditions_nfci"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "weekly",
+      "vintage_required": true,
+      "point_in_time_support": true,
+      "revision_sensitive": true,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "alfred_vintage_known_at_release_time",
+      "caveats": [
+        "Revisable series — must be sourced from ALFRED vintages (known_at = release time); never FRED latest, to stay point-in-time safe."
+      ],
+      "metadata": {
+        "acquisition": "ALFRED vintages (PIT)",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_alfred_bamlh0a0hym2_v0",
+      "provider": "alfred",
+      "source_id": "alfred_macro_vintage",
+      "series_id": "BAMLH0A0HYM2",
+      "feature_ids": [
+        "hy_oas_level",
+        "hy_oas_change_20d"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "vintage_required": true,
+      "point_in_time_support": true,
+      "revision_sensitive": true,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "alfred_vintage_known_at_release_time",
+      "caveats": [
+        "Revisable series — must be sourced from ALFRED vintages (known_at = release time); never FRED latest, to stay point-in-time safe."
+      ],
+      "metadata": {
+        "acquisition": "ALFRED vintages (PIT)",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_alfred_bamlc0a0cm_v0",
+      "provider": "alfred",
+      "source_id": "alfred_macro_vintage",
+      "series_id": "BAMLC0A0CM",
+      "feature_ids": [
+        "ig_oas_change_20d"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "vintage_required": true,
+      "point_in_time_support": true,
+      "revision_sensitive": true,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "alfred_vintage_known_at_release_time",
+      "caveats": [
+        "Revisable series — must be sourced from ALFRED vintages (known_at = release time); never FRED latest, to stay point-in-time safe."
+      ],
+      "metadata": {
+        "acquisition": "ALFRED vintages (PIT)",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_alfred_t5yie_v0",
+      "provider": "alfred",
+      "source_id": "alfred_macro_vintage",
+      "series_id": "T5YIE",
+      "feature_ids": [
+        "breakeven_5y",
+        "breakeven_5y_change_63d"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "vintage_required": true,
+      "point_in_time_support": true,
+      "revision_sensitive": true,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "alfred_vintage_known_at_release_time",
+      "caveats": [
+        "Revisable series — must be sourced from ALFRED vintages (known_at = release time); never FRED latest, to stay point-in-time safe."
+      ],
+      "metadata": {
+        "acquisition": "ALFRED vintages (PIT)",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_fred_dgs10_v0",
+      "provider": "fred",
+      "source_id": "fred_macro_latest",
+      "series_id": "DGS10",
+      "feature_ids": [
+        "yield_curve_10y_2y",
+        "dgs10_level",
+        "dgs10_change_20d"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "vintage_required": false,
+      "point_in_time_support": false,
+      "revision_sensitive": false,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "fred_latest_known_at_release_mvp_non_pit",
+      "caveats": [
+        "FRED latest (non-vintage): daily CMT yield; essentially final, minor late revisions — verify before causal use"
+      ],
+      "metadata": {
+        "vintage_false_justification": "daily CMT yield; essentially final, minor late revisions — verify before causal use",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_fred_dgs2_v0",
+      "provider": "fred",
+      "source_id": "fred_macro_latest",
+      "series_id": "DGS2",
+      "feature_ids": [
+        "yield_curve_10y_2y",
+        "dgs2_level"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "vintage_required": false,
+      "point_in_time_support": false,
+      "revision_sensitive": false,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "fred_latest_known_at_release_mvp_non_pit",
+      "caveats": [
+        "FRED latest (non-vintage): daily CMT yield; essentially final, minor late revisions — verify before causal use"
+      ],
+      "metadata": {
+        "vintage_false_justification": "daily CMT yield; essentially final, minor late revisions — verify before causal use",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_fred_sofr_v0",
+      "provider": "fred",
+      "source_id": "fred_macro_latest",
+      "series_id": "SOFR",
+      "feature_ids": [
+        "sofr_level"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "vintage_required": false,
+      "point_in_time_support": false,
+      "revision_sensitive": false,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "fred_latest_known_at_release_mvp_non_pit",
+      "caveats": [
+        "FRED latest (non-vintage): overnight rate; occasional T+1 revision, otherwise final — verify before causal use"
+      ],
+      "metadata": {
+        "vintage_false_justification": "overnight rate; occasional T+1 revision, otherwise final — verify before causal use",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_cboe_vix_v0",
+      "provider": "cboe",
+      "source_id": "cboe_vix_reference",
+      "series_id": "VIX",
+      "feature_ids": [
+        "vix_level",
+        "vix_change_20d",
+        "vix_term_structure_slope"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "vintage_required": false,
+      "point_in_time_support": true,
+      "revision_sensitive": false,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "cboe_close_known_at_eod_mvp_non_pit",
+      "caveats": [
+        "CBOE access mode UNCERTAIN: candidate public daily-history CSV (cdn.cboe.com); verify availability/ToS before fetch; full vol surfaces are paid."
+      ],
+      "metadata": {
+        "planned_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "fetch_executed": false
+      }
+    },
+    {
+      "request_id": "req_cboe_vix3m_v0",
+      "provider": "cboe",
+      "source_id": "cboe_vix_reference",
+      "series_id": "VIX3M",
+      "feature_ids": [
+        "vix_term_structure_slope"
+      ],
+      "start_date": "2020-01-01",
+      "end_date": "2026-06-09",
+      "frequency": "daily",
+      "vintage_required": false,
+      "point_in_time_support": true,
+      "revision_sensitive": false,
+      "network_allowed": false,
+      "requires_explicit_go": true,
+      "known_at_policy": "cboe_close_known_at_eod_mvp_non_pit",
+      "caveats": [
+        "CBOE access mode UNCERTAIN: candidate public daily-history CSV (cdn.cboe.com); verify availability/ToS before fetch; full vol surfaces are paid."
+      ],
+      "metadata": {
+        "planned_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+        "fetch_executed": false
+      }
+    }
+  ],
+  "created_at": "2026-06-09T00:00:00+00:00",
+  "network_allowed": false,
+  "requires_explicit_go": true,
+  "target_lake_root": "data/lake",
+  "target_registry_path": "data/registry.sqlite",
+  "expected_artifacts": [
+    "data/lake/alfred/macro/WALCL/<snapshot_id>/part.jsonl",
+    "data/lake/alfred/macro/RRPONTSYD/<snapshot_id>/part.jsonl",
+    "data/lake/alfred/macro/WTREGEN/<snapshot_id>/part.jsonl",
+    "data/lake/alfred/macro/NFCI/<snapshot_id>/part.jsonl",
+    "data/lake/alfred/macro/BAMLH0A0HYM2/<snapshot_id>/part.jsonl",
+    "data/lake/alfred/macro/BAMLC0A0CM/<snapshot_id>/part.jsonl",
+    "data/lake/alfred/macro/T5YIE/<snapshot_id>/part.jsonl",
+    "data/lake/fred/macro/DGS10/<snapshot_id>/part.jsonl",
+    "data/lake/fred/macro/DGS2/<snapshot_id>/part.jsonl",
+    "data/lake/fred/macro/SOFR/<snapshot_id>/part.jsonl",
+    "data/lake/cboe/macro/VIX/<snapshot_id>/part.jsonl",
+    "data/lake/cboe/macro/VIX3M/<snapshot_id>/part.jsonl",
+    "registry: source(alfred_macro_vintage / fred_macro_latest / cboe_vix_reference)",
+    "registry: dataset_snapshot per series"
+  ],
+  "validation_checks": [
+    "ALFRED series sourced as vintages (known_at = release time, PIT)",
+    "FRED-latest series carry an explicit vintage_false_justification caveat",
+    "CBOE access mode caveat present; URL is candidate-only (verify before fetch)",
+    "no-network assertion passes (network_allowed=False until explicit run)",
+    "explicit GO required before execution",
+    "each feature_id maps to a Step-48 definition; writes only under explicit gitignored paths"
+  ],
+  "caveats": [
+    "Revisable macro (WALCL/RRP/TGA/NFCI/OAS/breakeven) MUST come from ALFRED vintages.",
+    "FRED latest accepted only for quasi-final daily rates (DGS10/DGS2/SOFR) with caveat.",
+    "CBOE VIX/VIX3M access uncertain (public CSV vs paid) — verify before fetch.",
+    "known_at policies here are MVP/non-PIT placeholders except ALFRED vintages."
+  ]
+}

@@ -1,0 +1,5 @@
+symbol,feature_id,reference_bar_date,manual_value,step59_value,delta,tolerance,status,window_start_date,window_end_date,n_rows_used,current_bar_excluded,source_snapshot_id,known_at_policy,notes
+SPY,spy_return_63d,2026-06-08,0.0860501375,0.08605014,2.5178182733176513e-09,1e-08,WARN,2026-03-09,2026-06-08,2,False,snap_tiingo_83374d3e57bc1995,fetch_time_as_known_at_mvp_non_pit,ln(close[ref]/close[ref-63]); current bar IS the reference endpoint
+SPY,spy_price_above_sma200,2026-06-08,True,True,1.1368683772161603e-13,1e-06,WARN,2025-08-20,2026-06-05,200,True,snap_tiingo_83374d3e57bc1995,fetch_time_as_known_at_mvp_non_pit,close[ref]=739.22 vs SMA200(manual)=683.9265; current bar excluded
+QQQ,qqq_return_63d,2026-06-08,0.1639978604,0.16399786,3.5008632104371884e-10,1e-08,WARN,2026-03-09,2026-06-08,2,False,snap_tiingo_5a05ed8456be2d61,fetch_time_as_known_at_mvp_non_pit,ln(close[ref]/close[ref-63]); current bar IS the reference endpoint
+QQQ,qqq_price_above_sma200,2026-06-08,True,True,0.0,1e-06,WARN,2025-08-20,2026-06-05,200,True,snap_tiingo_5a05ed8456be2d61,fetch_time_as_known_at_mvp_non_pit,close[ref]=716.07 vs SMA200(manual)=621.82015; current bar excluded

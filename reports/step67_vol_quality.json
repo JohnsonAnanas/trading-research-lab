@@ -1,0 +1,54 @@
+{
+  "overall_status": "WARN",
+  "n_series": 2,
+  "n_pass": 0,
+  "n_warn": 2,
+  "n_fail": 0,
+  "term_structure_ready": true,
+  "vix3m_available": true,
+  "series": [
+    {
+      "series_id": "VIX",
+      "provider": "cboe",
+      "row_count": 9202,
+      "min_date": "1990-01-02",
+      "max_date": "2026-06-08",
+      "duplicate_date_count": 0,
+      "missing_value_count": 0,
+      "nonpositive_count": 0,
+      "max_value": 82.69,
+      "outlier_high_count": 0,
+      "freshness_lag_days": 1,
+      "source_caveat": "non_pit",
+      "content_hash_present": true,
+      "status": "WARN",
+      "failures": [],
+      "warnings": [
+        "non-PIT known_at policy (cboe_close_known_at_eod_mvp_non_pit)"
+      ]
+    },
+    {
+      "series_id": "VIX3M",
+      "provider": "cboe",
+      "row_count": 4205,
+      "min_date": "2009-09-18",
+      "max_date": "2026-06-08",
+      "duplicate_date_count": 0,
+      "missing_value_count": 0,
+      "nonpositive_count": 0,
+      "max_value": 72.98,
+      "outlier_high_count": 0,
+      "freshness_lag_days": 1,
+      "source_caveat": "non_pit",
+      "content_hash_present": true,
+      "status": "WARN",
+      "failures": [],
+      "warnings": [
+        "non-PIT known_at policy (cboe_close_known_at_eod_mvp_non_pit)"
+      ]
+    }
+  ],
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "is_trade_signal": false
+}

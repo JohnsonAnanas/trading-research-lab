@@ -1,0 +1,14 @@
+scenario,expected_regime,actual_regime,confidence,severity,transition_risk,pass,top_evidence,contradictions,missing_features
+growth_risk_on,growth_risk_on,growth_risk_on,1.0,low,0.0,PASS,"calm uptrend: both indices > SMA200, low VIX, tight credit, growth leading",,0
+broadening_cyclical,broadening_cyclical,broadening_cyclical,1.0,low,0.0,PASS,"broadening: equal-weight outperforming while growth lags, uptrend intact",,0
+inflation_commodity,inflation_commodity,inflation_commodity,1.0,medium,0.0,PASS,rising breakevens with commodity strength,,0
+rates_stress,rates_stress,rates_stress,1.0,medium,0.0,PASS,rapid rate rise with credit still calm,,0
+credit_stress,credit_stress,credit_stress,1.0,high,0.2,PASS,HY OAS blowout (leading credit-stress signal),,0
+liquidity_stress,liquidity_stress,liquidity_stress,1.0,high,0.2,PASS,net liquidity draining (WALCL-RRP-TGA falling),,0
+volatility_shock,volatility_shock,volatility_shock,1.0,high,0.4,PASS,VIX spike with inverted term structure (backwardation),,0
+recession,recession,recession,1.0,high,0.4,PASS,inverted curve with broad downtrend,,0
+recovery,recovery,recovery,1.0,low,0.0,PASS,credit healing with price recovering,,0
+sideways_choppy,sideways_choppy,sideways_choppy,0.5,low,0.0,PASS,no active regime signature met the threshold; inputs are directionless,,0
+bubble_euphoria,bubble_euphoria,bubble_euphoria,1.0,medium,0.0,PASS,narrow euphoric leadership with very low vol,,0
+deleveraging,deleveraging,deleveraging,1.0,high,0.4,PASS,leaders breaking with vol up and moderate credit widening (no backwardation),,0
+unknown_missing_features,unknown,unknown,0.15,none,0.0,PASS,,,21

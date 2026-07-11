@@ -1,0 +1,283 @@
+{
+  "step": "60",
+  "overall_status": "WARN",
+  "asof_date": "2026-06-09",
+  "symbols": [
+    "SPY",
+    "QQQ"
+  ],
+  "known_at_policy": "fetch_time_as_known_at_mvp_non_pit",
+  "point_in_time_caveat": true,
+  "non_pit_documented": true,
+  "no_lookahead_passed": true,
+  "no_lookahead_note": "clean",
+  "no_lookahead_values_checked": 4,
+  "features": [
+    {
+      "feature_id": "spy_return_63d",
+      "symbol": "SPY",
+      "asof_date": "2026-06-09",
+      "status": "WARN",
+      "checks": [
+        {
+          "check_name": "return_value_match",
+          "status": "PASS",
+          "expected": 0.08605014,
+          "actual": 0.0860501375,
+          "tolerance": 1e-08,
+          "details": "delta=2.52e-09"
+        },
+        {
+          "check_name": "source_snapshot_match",
+          "status": "PASS",
+          "expected": "snap_tiingo_83374d3e57bc1995",
+          "actual": "snap_tiingo_83374d3e57bc1995",
+          "tolerance": null,
+          "details": ""
+        },
+        {
+          "check_name": "known_at_caveat",
+          "status": "WARN",
+          "expected": "non-PIT documented (WARN)",
+          "actual": "fetch_time_as_known_at_mvp_non_pit",
+          "tolerance": null,
+          "details": "known_at=fetch_time MVP non-PIT (not production point-in-time truth)"
+        }
+      ],
+      "warnings": [
+        "known_at_caveat"
+      ],
+      "errors": []
+    },
+    {
+      "feature_id": "spy_price_above_sma200",
+      "symbol": "SPY",
+      "asof_date": "2026-06-09",
+      "status": "WARN",
+      "checks": [
+        {
+          "check_name": "sma200_value_match",
+          "status": "PASS",
+          "expected": 683.9265,
+          "actual": 683.9265,
+          "tolerance": 1e-06,
+          "details": "delta=1.14e-13"
+        },
+        {
+          "check_name": "price_above_sma_match",
+          "status": "PASS",
+          "expected": true,
+          "actual": true,
+          "tolerance": null,
+          "details": ""
+        },
+        {
+          "check_name": "latest_close_match",
+          "status": "PASS",
+          "expected": 739.22,
+          "actual": 739.22,
+          "tolerance": 1e-06,
+          "details": ""
+        },
+        {
+          "check_name": "current_bar_excluded_from_sma",
+          "status": "PASS",
+          "expected": true,
+          "actual": true,
+          "tolerance": null,
+          "details": "window 2025-08-20..2026-06-05 (200 rows), ref excluded"
+        },
+        {
+          "check_name": "source_snapshot_match",
+          "status": "PASS",
+          "expected": "snap_tiingo_83374d3e57bc1995",
+          "actual": "snap_tiingo_83374d3e57bc1995",
+          "tolerance": null,
+          "details": ""
+        },
+        {
+          "check_name": "known_at_caveat",
+          "status": "WARN",
+          "expected": "non-PIT documented (WARN)",
+          "actual": "fetch_time_as_known_at_mvp_non_pit",
+          "tolerance": null,
+          "details": "known_at=fetch_time MVP non-PIT (not production point-in-time truth)"
+        }
+      ],
+      "warnings": [
+        "known_at_caveat"
+      ],
+      "errors": []
+    },
+    {
+      "feature_id": "qqq_return_63d",
+      "symbol": "QQQ",
+      "asof_date": "2026-06-09",
+      "status": "WARN",
+      "checks": [
+        {
+          "check_name": "return_value_match",
+          "status": "PASS",
+          "expected": 0.16399786,
+          "actual": 0.1639978604,
+          "tolerance": 1e-08,
+          "details": "delta=3.50e-10"
+        },
+        {
+          "check_name": "source_snapshot_match",
+          "status": "PASS",
+          "expected": "snap_tiingo_5a05ed8456be2d61",
+          "actual": "snap_tiingo_5a05ed8456be2d61",
+          "tolerance": null,
+          "details": ""
+        },
+        {
+          "check_name": "known_at_caveat",
+          "status": "WARN",
+          "expected": "non-PIT documented (WARN)",
+          "actual": "fetch_time_as_known_at_mvp_non_pit",
+          "tolerance": null,
+          "details": "known_at=fetch_time MVP non-PIT (not production point-in-time truth)"
+        }
+      ],
+      "warnings": [
+        "known_at_caveat"
+      ],
+      "errors": []
+    },
+    {
+      "feature_id": "qqq_price_above_sma200",
+      "symbol": "QQQ",
+      "asof_date": "2026-06-09",
+      "status": "WARN",
+      "checks": [
+        {
+          "check_name": "sma200_value_match",
+          "status": "PASS",
+          "expected": 621.82015,
+          "actual": 621.82015,
+          "tolerance": 1e-06,
+          "details": "delta=0.00e+00"
+        },
+        {
+          "check_name": "price_above_sma_match",
+          "status": "PASS",
+          "expected": true,
+          "actual": true,
+          "tolerance": null,
+          "details": ""
+        },
+        {
+          "check_name": "latest_close_match",
+          "status": "PASS",
+          "expected": 716.07,
+          "actual": 716.07,
+          "tolerance": 1e-06,
+          "details": ""
+        },
+        {
+          "check_name": "current_bar_excluded_from_sma",
+          "status": "PASS",
+          "expected": true,
+          "actual": true,
+          "tolerance": null,
+          "details": "window 2025-08-20..2026-06-05 (200 rows), ref excluded"
+        },
+        {
+          "check_name": "source_snapshot_match",
+          "status": "PASS",
+          "expected": "snap_tiingo_5a05ed8456be2d61",
+          "actual": "snap_tiingo_5a05ed8456be2d61",
+          "tolerance": null,
+          "details": ""
+        },
+        {
+          "check_name": "known_at_caveat",
+          "status": "WARN",
+          "expected": "non-PIT documented (WARN)",
+          "actual": "fetch_time_as_known_at_mvp_non_pit",
+          "tolerance": null,
+          "details": "known_at=fetch_time MVP non-PIT (not production point-in-time truth)"
+        }
+      ],
+      "warnings": [
+        "known_at_caveat"
+      ],
+      "errors": []
+    }
+  ],
+  "recalc_rows": [
+    {
+      "symbol": "SPY",
+      "feature_id": "spy_return_63d",
+      "reference_bar_date": "2026-06-08",
+      "manual_value": 0.0860501375,
+      "step59_value": 0.08605014,
+      "delta": 2.5178182733176513e-09,
+      "tolerance": 1e-08,
+      "status": "WARN",
+      "window_start_date": "2026-03-09",
+      "window_end_date": "2026-06-08",
+      "n_rows_used": 2,
+      "current_bar_excluded": false,
+      "source_snapshot_id": "snap_tiingo_83374d3e57bc1995",
+      "known_at_policy": "fetch_time_as_known_at_mvp_non_pit",
+      "notes": "ln(close[ref]/close[ref-63]); current bar IS the reference endpoint"
+    },
+    {
+      "symbol": "SPY",
+      "feature_id": "spy_price_above_sma200",
+      "reference_bar_date": "2026-06-08",
+      "manual_value": true,
+      "step59_value": true,
+      "delta": 1.1368683772161603e-13,
+      "tolerance": 1e-06,
+      "status": "WARN",
+      "window_start_date": "2025-08-20",
+      "window_end_date": "2026-06-05",
+      "n_rows_used": 200,
+      "current_bar_excluded": true,
+      "source_snapshot_id": "snap_tiingo_83374d3e57bc1995",
+      "known_at_policy": "fetch_time_as_known_at_mvp_non_pit",
+      "notes": "close[ref]=739.22 vs SMA200(manual)=683.9265; current bar excluded"
+    },
+    {
+      "symbol": "QQQ",
+      "feature_id": "qqq_return_63d",
+      "reference_bar_date": "2026-06-08",
+      "manual_value": 0.1639978604,
+      "step59_value": 0.16399786,
+      "delta": 3.5008632104371884e-10,
+      "tolerance": 1e-08,
+      "status": "WARN",
+      "window_start_date": "2026-03-09",
+      "window_end_date": "2026-06-08",
+      "n_rows_used": 2,
+      "current_bar_excluded": false,
+      "source_snapshot_id": "snap_tiingo_5a05ed8456be2d61",
+      "known_at_policy": "fetch_time_as_known_at_mvp_non_pit",
+      "notes": "ln(close[ref]/close[ref-63]); current bar IS the reference endpoint"
+    },
+    {
+      "symbol": "QQQ",
+      "feature_id": "qqq_price_above_sma200",
+      "reference_bar_date": "2026-06-08",
+      "manual_value": true,
+      "step59_value": true,
+      "delta": 0.0,
+      "tolerance": 1e-06,
+      "status": "WARN",
+      "window_start_date": "2025-08-20",
+      "window_end_date": "2026-06-05",
+      "n_rows_used": 200,
+      "current_bar_excluded": true,
+      "source_snapshot_id": "snap_tiingo_5a05ed8456be2d61",
+      "known_at_policy": "fetch_time_as_known_at_mvp_non_pit",
+      "notes": "close[ref]=716.07 vs SMA200(manual)=621.82015; current bar excluded"
+    }
+  ],
+  "uses_regime_classification": false,
+  "uses_signal": false,
+  "uses_strategy": false,
+  "uses_backtest": false
+}

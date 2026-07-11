@@ -1,0 +1,17 @@
+feature_id,value,supporting,reference_date
+xlk_return_63d,0.27252665,True,2026-06-08
+xly_return_63d,0.00366333,True,2026-06-08
+xlc_return_63d,-0.05054976,True,2026-06-08
+xlf_return_63d,0.03363786,True,2026-06-08
+xli_return_63d,0.02464381,True,2026-06-08
+xle_return_63d,0.0192583,True,2026-06-08
+xlp_return_63d,-0.02765807,True,2026-06-08
+xlu_return_63d,-0.05248762,True,2026-06-08
+xlv_return_63d,0.00202807,True,2026-06-08
+xlre_return_63d,0.0413348,True,2026-06-08
+xlb_return_63d,0.01532521,True,2026-06-08
+sector_dispersion_63d,0.08377535,False,2026-06-08
+sector_breadth_positive_63d,0.727273,True,2026-06-08
+cyclical_vs_defensive_63d,0.05469648,True,2026-06-08
+tech_vs_market_63d,0.18001643,True,2026-06-08
+energy_commodity_confirmation,1.0,True,2026-06-08

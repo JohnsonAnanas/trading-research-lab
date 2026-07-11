@@ -1,0 +1,15 @@
+from	o,growth_risk_on,broadening_cyclical,inflation_commodity,rates_stress,credit_stress,liquidity_stress,volatility_shock,recession,recovery,sideways_choppy,bubble_euphoria,deleveraging,no_clear_signal,unknown
+growth_risk_on,253,7,17,5,0,1,2,5,1,3,2,0,25,0
+broadening_cyclical,6,181,14,2,0,1,1,2,1,0,0,0,10,0
+inflation_commodity,18,11,272,3,0,0,2,0,0,0,0,0,9,0
+rates_stress,7,2,1,57,0,0,0,1,0,1,0,0,7,0
+credit_stress,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+liquidity_stress,2,1,0,0,0,10,0,0,0,0,0,0,1,0
+volatility_shock,0,1,2,0,1,0,57,3,0,1,0,0,5,0
+recession,3,4,0,2,0,0,3,100,0,0,0,0,3,0
+recovery,0,2,0,0,0,1,0,0,0,0,0,0,1,0
+sideways_choppy,2,0,1,2,0,0,0,0,0,16,0,0,6,0
+bubble_euphoria,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+deleveraging,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+no_clear_signal,29,9,8,5,1,1,3,4,2,6,0,0,362,0
+unknown,0,0,0,0,0,0,0,0,0,0,0,0,1,20

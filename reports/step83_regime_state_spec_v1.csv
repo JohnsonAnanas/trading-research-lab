@@ -1,0 +1,15 @@
+regime,kind,severity_default,positive_evidence_required,actionable,notes
+growth_risk_on,directional,low,yes,no,uptrend + tight credit + calm vol (vol-band proposed Step 82)
+broadening_cyclical,directional,low,yes,no,equal-weight outperforms while growth lags
+inflation_commodity,directional,medium,yes,no,rising breakevens + commodity strength
+rates_stress,stress,medium,yes,no,proposed: add persistent rate-drift component (Step 82)
+credit_stress,stress,high,yes,no,HY OAS blowout (now bps-correct; needs >5% in data window)
+liquidity_stress,stress,high,yes,no,net liquidity draining
+volatility_shock,stress,high,yes,no,VIX spike + backwardation
+recession,stress,high,yes,no,inverted curve + downtrend
+recovery,directional,low,yes,no,credit healing + price recovering (now reachable v1)
+bubble_euphoria,directional,medium,yes,no,narrow euphoric leadership, low vol
+deleveraging,stress,high,yes,no,leaders break + vol up + moderate credit widening (still rare)
+sideways_choppy,directional_absence,low,yes,no,"v1: TRUE range — requires POSITIVE evidence (low |return_63d|, moderate VIX, low dispersion)"
+no_clear_signal,fallback,none,no,no,"v1 NEW: no signature matched (was lumped into sideways_choppy); confidence statement, NOT a regime"
+unknown,abstain,none,no,no,too few inputs / history start; monitor abstains

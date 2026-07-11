@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading-lab"
+version = "0.0.1"
+description = "Knowledge-driven quantitative trading research lab — infrastructure skeleton (Step 45E)."
+requires-python = ">=3.11"
+readme = "README.md"
+# Data stack is DECLARED here but NOT imported by the skeleton packages yet.
+# The unittest suite runs with the stdlib only — these are not required to test.
+dependencies = [
+    "pandas>=2.0",
+    "polars>=0.20",
+    "pyarrow>=14.0",
+    "duckdb>=0.10",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.4",
+    "mypy>=1.8",
+    # pytest is OPTIONAL — tests must also run with `python -m unittest`.
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["trading_lab*"]
+
+[tool.setuptools.package-data]
+# Ship the registry schema with the package (no new dependency).
+"trading_lab.data.registry" = ["*.sql"]
+
+[tool.ruff]
+src = ["src", "tests", "tools"]
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src", "tools"]

@@ -1,0 +1,41 @@
+{
+  "step": "72",
+  "as_of": "2026-06-09",
+  "market_understanding": {
+    "regime_snapshot": "sideways_choppy",
+    "confidence": 0.5,
+    "transition_risk": 0.0,
+    "is_trade_signal": false,
+    "thresholds_illustrative": true,
+    "note": "read-only observation; not a trading signal; not advice"
+  },
+  "panel_status": "WARN",
+  "audits": {"price_cross_asset": "WARN", "macro_vol": "WARN", "n_fail": 0},
+  "robust_pit_features": ["net_liquidity_walcl_rrp_tga", "net_liquidity_change_4w",
+    "financial_conditions_nfci", "breakeven_5y", "breakeven_5y_change_63d"],
+  "caveated_features": {
+    "non_pit_fetch_time": ["prices (Tiingo)", "DGS10", "DGS2", "SOFR", "VIX", "VIX3M"],
+    "limited_history_3y": ["hy_oas_level", "hy_oas_change_20d", "ig_oas_change_20d"]
+  },
+  "missing_or_weak_data": [
+    "real PIT known_at policy (close + publication lag) for prices/FRED/CBOE",
+    "credit OAS PIT history limited to ~3y",
+    "sector dispersion / breadth panel not ingested",
+    "positioning / flows (P4, not fetched)"
+  ],
+  "next_research_actions": [
+    {"id": 1, "title": "Real PIT known_at policy", "detail": "Replace fetch_time MVP with close+publication-lag known_at for prices/FRED/CBOE to make the layer backtest-ready.", "no_trade": true},
+    {"id": 2, "title": "Long credit context", "detail": "Decide HYG/TLT price proxy (PIT-clean) vs FRED-latest OAS labelled non-PIT as context; document, never silent fallback.", "no_trade": true},
+    {"id": 3, "title": "Read-only regime distribution over history", "detail": "Apply the monitor across past dates (observation only) to inspect regime distribution and threshold plausibility; no optimisation, no trade.", "no_trade": true}
+  ],
+  "do_not_do_now": [
+    "build a strategy / emit signals / size positions",
+    "backtest or calibrate-to-maximize",
+    "treat the sideways_choppy label as actionable",
+    "silently substitute non-PIT data into the PIT layer",
+    "touch legacy / re-enable execution"
+  ],
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "is_trade_signal": false
+}

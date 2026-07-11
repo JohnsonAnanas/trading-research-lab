@@ -1,0 +1,11 @@
+dataset,priority,source_candidate,free_or_paid,point_in_time_available,revision_risk,survivorship_risk,license_risk,freshness_expected,implementation_difficulty,research_value,decision,notes
+OHLCV adjusted (total-return),P1,"Norgate, Tiingo, Stooq, Polygon",free-to-paid,partial,medium,high,low,EOD T+0,medium,high,BUILD,"Reconstruct from raw + corporate actions; prefer survivorship-free (Norgate) for universe"
+OHLCV unadjusted (raw),P1,"Stooq, Tiingo, Polygon, Alpaca",free-to-freemium,yes,low,high,low,EOD T+0,low,high,BUILD,"Store raw bars as-printed; adjusted view derived PIT-correctly"
+Corporate actions,P1,"Tiingo, Polygon, Norgate",freemium-to-paid,partial,medium,medium,low,EOD,medium,high,BUILD,"Store announce_date(known_at) and ex_date(event_time) separately"
+FRED/ALFRED macro vintages,P1,FRED/ALFRED,free,yes,high,n/a,low,per-series (monthly/weekly + lag),medium,high,BUILD,"Vintages = the model case for ADR-0001; revisions are the point"
+Rates / yield curve,P1,FRED (DGS2/DGS10),free,yes,low,n/a,low,T+1,low,high,BUILD,"Full curve by maturity; discount-rate + regime signal"
+Credit spreads (ICE BofA OAS),P2,FRED (BAMLH0A0HYM2 / BAMLC0A0CM),free,yes,low,n/a,low,T+1,low,high,BUILD,"HY + IG; advanced risk thermometer"
+Volatility / VIX term structure,P2,"CBOE, FRED (VIXCLS)",free-to-medium,yes,low,n/a,low,T+0,low-medium,high,BUILD,"VIX + VIX9D/3M + VVIX + SKEW for VRP/regime"
+ETF universe / liquidity,P1,"Provider OHLCV + AUM (issuer/ETF.com)",free-to-paid,partial,low,high,low-medium,EOD,medium,high,BUILD,"Start with fixed curated liquid ETF list; ADV derived from bars; PIT membership"
+Sector / factor ETFs (OHLCV),P2,"Same OHLCV provider",free-to-freemium,partial,low,medium,low,EOD,low,medium-high,BUILD,"XLK..XLE + MTUM/QUAL/VLUE/USMV; breadth + factor proxies; short history"
+Trading calendar / exchange ref,P1,"exchange-calendars data, exchange sites",free,yes,low,n/a,low,static/annual,low,high,BUILD,"Foundational reference; everything in UTC + per-series publication lag"

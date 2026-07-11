@@ -1,0 +1,49 @@
+{
+  "schema_version": "1",
+  "report": "daily_market_intel",
+  "asof_date": "2026-06-08",
+  "primary_regime": "growth_risk_on",
+  "secondary_regimes": [],
+  "confidence": 0.5,
+  "severity": "low",
+  "transition_risk": 0.0,
+  "evidence": [
+    "risk appetite positive (HYG>TLT)",
+    "SPY 63d return positive",
+    "tech leading the market (breadth)"
+  ],
+  "contradictions": [],
+  "no_clear_reason": null,
+  "data_freshness": {
+    "panel_asof": "2026-06-08",
+    "n_features_present": 33,
+    "n_required_missing": 0
+  },
+  "feature_caveats": {
+    "prices_fred_cboe": "known_at = fetch time (non-PIT MVP, D+1 gate)",
+    "alfred": "PIT vintages",
+    "credit_oas": "PIT but short history (2023-06+)",
+    "credit_proxy": "HYG/TLT/SHY price-based context (non-PIT, not OAS)"
+  },
+  "data_quality_status": "ok",
+  "changed_vs_previous": {
+    "regime_changed": false,
+    "previous_date": "2026-06-05",
+    "previous_regime": "growth_risk_on",
+    "confidence_delta": 0.0,
+    "transition_risk_delta": 0.0
+  },
+  "active_preregistered_watches": [
+    {
+      "hypothesis": "H09",
+      "status": "ACTIVE_OOS_WATCH",
+      "detail": "3 episodes pending, 0 measurable; earliest forward-complete 2026-06-15 (~7 days); NO result yet"
+    }
+  ],
+  "explanation": "asof 2026-06-08: primary regime = growth_risk_on (confidence 0.5, severity low, transition_risk 0.0).\nevidence: risk appetite positive (HYG>TLT); SPY 63d return positive; tech leading the market (breadth)\nThis is a market-regime observation for research only \u2014 NOT a trading signal (is_trade_signal=False).\nIt describes synthetic/illustrative inputs only and makes no claim about the real current market.",
+  "thresholds_note": "Regime thresholds are ILLUSTRATIVE and NOT calibrated. This is a read-only market-state observation \u2014 not a trading signal, not an allocation.",
+  "not_a_trading_signal": "This is a market-regime observation for research only \u2014 NOT a trading signal (is_trade_signal=False).",
+  "is_trade_signal": false,
+  "uses_strategy": false,
+  "uses_backtest": false
+}

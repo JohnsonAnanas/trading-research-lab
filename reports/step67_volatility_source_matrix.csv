@@ -1,0 +1,6 @@
+source,series,access,cost,point_in_time,history,redistribution,verdict,notes
+cboe_cdn_public,VIX,public CSV cdn.cboe.com,free,close known EOD (MVP non-PIT label),1990+,CBOE terms,PRIMARY,simple public daily-history CSV; no anti-bot; chosen for VIX and VIX3M
+cboe_cdn_public,VIX3M,public CSV cdn.cboe.com,free,close known EOD,2009-09-18+,CBOE terms,PRIMARY,only public simple source for VIX3M term-structure; never fabricated
+fred_vixcls,VIX,fredgraph keyless,free,fetch-time (non-PIT),1990+,FRED public,FALLBACK_LEVEL_ONLY,VIX level fallback if CBOE fails; NO VIX3M equivalent
+yahoo_caret_vix,VIX,unofficial API,free,non-PIT/back-adjusted,long,ToS restricted,CROSS_CHECK_ONLY,single-value cross-check only; never primary
+paid_providers,VIX/VIX3M,Tiingo/Polygon/CBOE shop,paid,varies,long,license,REJECTED_MVP,not needed; CBOE public covers MVP

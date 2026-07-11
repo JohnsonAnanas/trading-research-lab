@@ -1,0 +1,49 @@
+{
+  "provider_primary": "cboe",
+  "executed": true,
+  "started_at": "2026-06-09T12:52:23.097699+00:00",
+  "finished_at": "2026-06-09T12:52:24.262136+00:00",
+  "lake_root": "data/lake",
+  "registry_path": "data/registry.sqlite",
+  "requests_attempted": [
+    "VIX",
+    "VIX3M"
+  ],
+  "requests_succeeded": [
+    "VIX",
+    "VIX3M"
+  ],
+  "requests_failed": [],
+  "fallback_used": [],
+  "term_structure_ready": true,
+  "series": [
+    {
+      "series_id": "VIX",
+      "provider": "cboe",
+      "status": "ok",
+      "snapshot_id": "snap_cboe_vix_0797b8da2ecf",
+      "content_hash": "0797b8da2ecf20fd6778c9e435c309c57050bd2a10f8d171a81e688a1f588158",
+      "row_count": 9202,
+      "min_date": "1990-01-02",
+      "max_date": "2026-06-08",
+      "fallback_from_cboe": false,
+      "lake_path": "data\\lake\\vol\\cboe\\VIX\\snap_cboe_vix_0797b8da2ecf\\part.jsonl"
+    },
+    {
+      "series_id": "VIX3M",
+      "provider": "cboe",
+      "status": "ok",
+      "snapshot_id": "snap_cboe_vix3m_7bd293823566",
+      "content_hash": "7bd29382356639dfa4812309ceb0e433f29c6645d0bf7c1a3e4018f2b9793303",
+      "row_count": 4205,
+      "min_date": "2009-09-18",
+      "max_date": "2026-06-08",
+      "fallback_from_cboe": false,
+      "lake_path": "data\\lake\\vol\\cboe\\VIX3M\\snap_cboe_vix3m_7bd293823566\\part.jsonl"
+    }
+  ],
+  "vix3m_never_fabricated": true,
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "is_trade_signal": false
+}

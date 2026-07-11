@@ -1,0 +1,7 @@
+[
+  {"date":"2020-01-02T00:00:00.000Z","open":323.54,"high":324.89,"low":322.53,"close":324.87,"volume":59151201,"adjOpen":300.10,"adjHigh":301.35,"adjLow":299.16,"adjClose":301.33,"adjVolume":59151201,"divCash":0.0,"splitFactor":1.0},
+  {"date":"2020-01-03T00:00:00.000Z","open":321.16,"high":323.64,"low":321.10,"close":322.41,"volume":77709715,"adjOpen":297.89,"adjHigh":300.19,"adjLow":297.84,"adjClose":299.05,"adjVolume":77709715,"divCash":0.0,"splitFactor":1.0},
+  {"date":"2020-01-06T00:00:00.000Z","open":320.49,"high":323.73,"low":320.36,"close":323.64,"volume":55653997,"adjOpen":297.27,"adjHigh":300.27,"adjLow":297.15,"adjClose":300.19,"adjVolume":55653997,"divCash":0.0,"splitFactor":1.0},
+  {"date":"2020-03-20T00:00:00.000Z","open":247.19,"high":252.84,"low":228.02,"close":228.80,"volume":188300326,"adjOpen":229.93,"adjHigh":235.18,"adjLow":212.10,"adjClose":212.83,"adjVolume":188300326,"divCash":1.406,"splitFactor":1.0},
+  {"date":"2020-06-19T00:00:00.000Z","open":312.04,"high":314.50,"low":307.50,"close":308.64,"volume":111383094,"adjOpen":289.20,"adjHigh":291.48,"adjLow":284.98,"adjClose":286.07,"adjVolume":111383094,"divCash":1.366,"splitFactor":1.0}
+]

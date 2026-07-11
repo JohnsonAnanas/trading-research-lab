@@ -1,0 +1,9 @@
+instrument_id,status,row_count,min_date,max_date,duplicate_date_count,approx_weekday_gap_count,ohlc_violation_count,negative_volume_count,zero_volume_count,return_outlier_count,max_abs_return,action_count,divcash_count,split_count,invalid_split_count,content_hash_present,known_at_policy
+tiingo:US:DBC,WARN,1616,2020-01-02,2026-06-08,0,62,0,0,0,0,0.079444,1616,4,0,0,True,fetch_time_as_known_at_mvp_non_pit
+tiingo:US:GLD,WARN,1616,2020-01-02,2026-06-08,0,62,0,0,0,0,0.102742,1616,0,0,0,True,fetch_time_as_known_at_mvp_non_pit
+tiingo:US:HYG,WARN,1616,2020-01-02,2026-06-08,0,62,0,0,0,0,0.065459,1616,77,0,0,True,fetch_time_as_known_at_mvp_non_pit
+tiingo:US:QQQ,WARN,1616,2020-01-02,2026-06-08,0,62,0,0,0,0,0.120031,1616,26,0,0,True,fetch_time_as_known_at_mvp_non_pit
+tiingo:US:RSP,WARN,1616,2020-01-02,2026-06-08,0,62,0,0,0,0,0.120415,1616,25,0,0,True,fetch_time_as_known_at_mvp_non_pit
+tiingo:US:SHY,WARN,1616,2020-01-02,2026-06-08,0,62,0,0,0,0,0.009974,1616,77,0,0,True,fetch_time_as_known_at_mvp_non_pit
+tiingo:US:SPY,WARN,1616,2020-01-02,2026-06-08,0,62,0,0,0,0,0.109424,1616,25,0,0,True,fetch_time_as_known_at_mvp_non_pit
+tiingo:US:TLT,WARN,1616,2020-01-02,2026-06-08,0,62,0,0,0,0,0.075196,1616,77,0,0,True,fetch_time_as_known_at_mvp_non_pit

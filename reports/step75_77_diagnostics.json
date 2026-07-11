@@ -1,0 +1,333 @@
+{
+  "panel_step74": {
+    "n_dates": 1616,
+    "date_min": "2020-01-02",
+    "date_max": "2026-06-08",
+    "n_features": 24,
+    "lookahead_fail": 0,
+    "coverage": {
+      "breakeven_5y": 1615,
+      "breakeven_5y_change_63d": 1552,
+      "commodity_return_63d": 1552,
+      "dgs10_change_20d": 1595,
+      "dgs10_level": 1615,
+      "dgs2_level": 1615,
+      "financial_conditions_nfci": 1612,
+      "hy_oas_change_20d": 733,
+      "hy_oas_level": 751,
+      "hyg_tlt_relative_63d": 1552,
+      "ig_oas_change_20d": 733,
+      "net_liquidity_change_4w": 1597,
+      "qqq_price_above_sma200": 1415,
+      "qqq_return_63d": 1552,
+      "qqq_spy_relative_63d": 1552,
+      "rsp_spy_relative_63d": 1552,
+      "shy_spy_relative_63d": 1552,
+      "sofr_level": 1615,
+      "spy_price_above_sma200": 1415,
+      "spy_return_63d": 1552,
+      "vix_change_20d": 1616,
+      "vix_level": 1616,
+      "vix_term_structure_slope": 1616,
+      "yield_curve_10y_2y": 1615
+    }
+  },
+  "distribution": {
+    "growth_risk_on": {
+      "days": 119,
+      "pct": 7.36
+    },
+    "broadening_cyclical": {
+      "days": 137,
+      "pct": 8.48
+    },
+    "inflation_commodity": {
+      "days": 306,
+      "pct": 18.94
+    },
+    "rates_stress": {
+      "days": 13,
+      "pct": 0.8
+    },
+    "credit_stress": {
+      "days": 0,
+      "pct": 0.0
+    },
+    "liquidity_stress": {
+      "days": 24,
+      "pct": 1.49
+    },
+    "volatility_shock": {
+      "days": 73,
+      "pct": 4.52
+    },
+    "recession": {
+      "days": 137,
+      "pct": 8.48
+    },
+    "recovery": {
+      "days": 0,
+      "pct": 0.0
+    },
+    "sideways_choppy": {
+      "days": 784,
+      "pct": 48.51
+    },
+    "bubble_euphoria": {
+      "days": 2,
+      "pct": 0.12
+    },
+    "deleveraging": {
+      "days": 0,
+      "pct": 0.0
+    },
+    "unknown": {
+      "days": 21,
+      "pct": 1.3
+    }
+  },
+  "rule_health": {
+    "n_days": 1616,
+    "per_regime": {
+      "growth_risk_on": {
+        "days": 119,
+        "pct": 7.36,
+        "never_triggered": false,
+        "too_frequent": false
+      },
+      "broadening_cyclical": {
+        "days": 137,
+        "pct": 8.48,
+        "never_triggered": false,
+        "too_frequent": false
+      },
+      "inflation_commodity": {
+        "days": 306,
+        "pct": 18.94,
+        "never_triggered": false,
+        "too_frequent": false
+      },
+      "rates_stress": {
+        "days": 13,
+        "pct": 0.8,
+        "never_triggered": false,
+        "too_frequent": false
+      },
+      "credit_stress": {
+        "days": 0,
+        "pct": 0.0,
+        "never_triggered": true,
+        "too_frequent": false
+      },
+      "liquidity_stress": {
+        "days": 24,
+        "pct": 1.49,
+        "never_triggered": false,
+        "too_frequent": false
+      },
+      "volatility_shock": {
+        "days": 73,
+        "pct": 4.52,
+        "never_triggered": false,
+        "too_frequent": false
+      },
+      "recession": {
+        "days": 137,
+        "pct": 8.48,
+        "never_triggered": false,
+        "too_frequent": false
+      },
+      "recovery": {
+        "days": 0,
+        "pct": 0.0,
+        "never_triggered": true,
+        "too_frequent": false
+      },
+      "sideways_choppy": {
+        "days": 784,
+        "pct": 48.51,
+        "never_triggered": false,
+        "too_frequent": false
+      },
+      "bubble_euphoria": {
+        "days": 2,
+        "pct": 0.12,
+        "never_triggered": false,
+        "too_frequent": false
+      },
+      "deleveraging": {
+        "days": 0,
+        "pct": 0.0,
+        "never_triggered": true,
+        "too_frequent": false
+      },
+      "unknown": {
+        "days": 21,
+        "pct": 1.3,
+        "never_triggered": false,
+        "too_frequent": false
+      }
+    },
+    "low_confidence_rate": 49.81,
+    "unknown_rate": 1.3,
+    "sideways_rate": 48.51,
+    "regime_changes": 216,
+    "regime_change_rate": 13.37,
+    "flags": [
+      "never_triggered: ['credit_stress', 'deleveraging', 'recovery'] (thresholds may be too strict)"
+    ]
+  },
+  "events": [
+    {
+      "name": "covid_crash_2020",
+      "start": "2020-02-19",
+      "end": "2020-03-23",
+      "n_days": 24,
+      "dominant_regime": "volatility_shock",
+      "top_regimes": [
+        "volatility_shock",
+        "sideways_choppy"
+      ],
+      "expected": [
+        "volatility_shock",
+        "deleveraging",
+        "credit_stress",
+        "liquidity_stress"
+      ],
+      "unknown_share": 0.0,
+      "status": "plausible",
+      "distribution": {
+        "sideways_choppy": 7,
+        "volatility_shock": 17
+      }
+    },
+    {
+      "name": "recovery_2020_2021",
+      "start": "2020-04-01",
+      "end": "2021-12-31",
+      "n_days": 443,
+      "dominant_regime": "inflation_commodity",
+      "top_regimes": [
+        "inflation_commodity",
+        "sideways_choppy",
+        "broadening_cyclical"
+      ],
+      "expected": [
+        "recovery",
+        "growth_risk_on",
+        "bubble_euphoria",
+        "broadening_cyclical"
+      ],
+      "unknown_share": 0.0,
+      "status": "review",
+      "distribution": {
+        "volatility_shock": 25,
+        "sideways_choppy": 168,
+        "inflation_commodity": 178,
+        "broadening_cyclical": 72
+      }
+    },
+    {
+      "name": "inflation_rates_shock_2022",
+      "start": "2022-01-01",
+      "end": "2022-10-31",
+      "n_days": 209,
+      "dominant_regime": "sideways_choppy",
+      "top_regimes": [
+        "sideways_choppy",
+        "recession",
+        "inflation_commodity"
+      ],
+      "expected": [
+        "rates_stress",
+        "inflation_commodity",
+        "deleveraging",
+        "credit_stress"
+      ],
+      "unknown_share": 0.0,
+      "status": "review",
+      "distribution": {
+        "sideways_choppy": 75,
+        "volatility_shock": 12,
+        "inflation_commodity": 51,
+        "recession": 71
+      }
+    },
+    {
+      "name": "banking_stress_2023",
+      "start": "2023-03-08",
+      "end": "2023-03-31",
+      "n_days": 18,
+      "dominant_regime": "sideways_choppy",
+      "top_regimes": [
+        "sideways_choppy",
+        "recession"
+      ],
+      "expected": [
+        "credit_stress",
+        "volatility_shock",
+        "liquidity_stress"
+      ],
+      "unknown_share": 0.0,
+      "status": "review",
+      "distribution": {
+        "sideways_choppy": 11,
+        "recession": 7
+      }
+    },
+    {
+      "name": "ai_growth_leadership_2023_2024",
+      "start": "2023-06-01",
+      "end": "2024-12-31",
+      "n_days": 399,
+      "dominant_regime": "sideways_choppy",
+      "top_regimes": [
+        "sideways_choppy",
+        "growth_risk_on",
+        "broadening_cyclical"
+      ],
+      "expected": [
+        "growth_risk_on",
+        "bubble_euphoria",
+        "broadening_cyclical"
+      ],
+      "unknown_share": 0.0,
+      "status": "plausible",
+      "distribution": {
+        "sideways_choppy": 230,
+        "bubble_euphoria": 2,
+        "growth_risk_on": 99,
+        "inflation_commodity": 21,
+        "rates_stress": 11,
+        "liquidity_stress": 3,
+        "recession": 8,
+        "volatility_shock": 1,
+        "broadening_cyclical": 24
+      }
+    },
+    {
+      "name": "recent_2025_2026",
+      "start": "2025-01-01",
+      "end": "2026-06-08",
+      "n_days": 358,
+      "dominant_regime": "sideways_choppy",
+      "top_regimes": [
+        "sideways_choppy",
+        "inflation_commodity",
+        "broadening_cyclical"
+      ],
+      "expected": [],
+      "unknown_share": 0.0,
+      "status": "open_no_expectation",
+      "distribution": {
+        "sideways_choppy": 215,
+        "rates_stress": 2,
+        "growth_risk_on": 20,
+        "inflation_commodity": 56,
+        "broadening_cyclical": 32,
+        "volatility_shock": 12,
+        "liquidity_stress": 21
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+feature_id,family,value,value_type,asof_date,reference_bar_date,source_symbols,source_snapshot_ids,known_at,known_at_policy,point_in_time_caveat,is_trade_signal,uses_regime_classification,notes
+spy_return_63d,price_trend,0.08605014,float,2026-06-09,2026-06-08,SPY,snap_tiingo_83374d3e57bc1995,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,catalogue
+qqq_return_63d,price_trend,0.16399786,float,2026-06-09,2026-06-08,QQQ,snap_tiingo_5a05ed8456be2d61,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,catalogue
+rsp_return_63d,price_trend,0.04381484,float,2026-06-09,2026-06-08,RSP,snap_tiingo_5c56a83f2e285296,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,supporting
+hyg_return_63d,price_trend,-0.00788934,float,2026-06-09,2026-06-08,HYG,snap_tiingo_792fa6a3439a0376,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,supporting
+tlt_return_63d,price_trend,-0.05304666,float,2026-06-09,2026-06-08,TLT,snap_tiingo_266f9adeec19a560,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,supporting
+shy_return_63d,price_trend,-0.01056669,float,2026-06-09,2026-06-08,SHY,snap_tiingo_49c05daa3c299c0f,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,supporting
+dbc_return_63d,price_trend,0.08236414,float,2026-06-09,2026-06-08,DBC,snap_tiingo_1b25c42eac428f40,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,supporting
+qqq_spy_relative_63d,leadership,0.07794772,float,2026-06-09,2026-06-08,QQQ|SPY,snap_tiingo_5a05ed8456be2d61|snap_tiingo_83374d3e57bc1995,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,catalogue
+rsp_spy_relative_63d,breadth,-0.04223529,float,2026-06-09,2026-06-08,RSP|SPY,snap_tiingo_5c56a83f2e285296|snap_tiingo_83374d3e57bc1995,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,catalogue
+hyg_tlt_relative_63d,risk_appetite,0.04515732,float,2026-06-09,2026-06-08,HYG|TLT,snap_tiingo_792fa6a3439a0376|snap_tiingo_266f9adeec19a560,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,catalogue
+shy_spy_relative_63d,risk_appetite,-0.09661682,float,2026-06-09,2026-06-08,SHY|SPY,snap_tiingo_49c05daa3c299c0f|snap_tiingo_83374d3e57bc1995,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,catalogue
+commodity_return_63d,inflation,0.08236414,float,2026-06-09,2026-06-08,DBC,snap_tiingo_1b25c42eac428f40,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,catalogue
+spy_price_above_sma200,price_trend,True,bool,2026-06-09,2026-06-08,SPY,snap_tiingo_83374d3e57bc1995,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,catalogue
+qqq_price_above_sma200,price_trend,True,bool,2026-06-09,2026-06-08,QQQ,snap_tiingo_5a05ed8456be2d61,2026-06-09T09:48:14.703035+00:00,fetch_time_as_known_at_mvp_non_pit,True,False,False,catalogue

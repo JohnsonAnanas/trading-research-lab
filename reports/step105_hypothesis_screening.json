@@ -1,0 +1,322 @@
+[
+  {
+    "hyp_id": "H01",
+    "category": "regime_transition",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "growth_risk_on": 19.93,
+      "volatility_shock": 4.33
+    },
+    "rarest_regime_pct": 4.33,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.25,
+    "max_overlap_with": "H04"
+  },
+  {
+    "hyp_id": "H02",
+    "category": "regime_transition",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "early_cycle_reflation": 3.53,
+      "inflation_commodity": 18.44
+    },
+    "rarest_regime_pct": 3.53,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.5,
+    "max_overlap_with": "H17"
+  },
+  {
+    "hyp_id": "H03",
+    "category": "regime_transition",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {},
+    "rarest_regime_pct": null,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.2,
+    "max_overlap_with": "H08"
+  },
+  {
+    "hyp_id": "H04",
+    "category": "regime_persistence",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "growth_risk_on": 19.93,
+      "no_clear_signal": 24.13
+    },
+    "rarest_regime_pct": 19.93,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.333,
+    "max_overlap_with": "H05"
+  },
+  {
+    "hyp_id": "H05",
+    "category": "regime_persistence",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "volatility_shock": 4.33
+    },
+    "rarest_regime_pct": 4.33,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 1.0,
+    "max_overlap_with": "H15"
+  },
+  {
+    "hyp_id": "H06",
+    "category": "cross_asset_confirmation",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "volatility_shock": 4.33,
+      "recession": 7.12
+    },
+    "rarest_regime_pct": 4.33,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.333,
+    "max_overlap_with": "H08"
+  },
+  {
+    "hyp_id": "H07",
+    "category": "cross_asset_confirmation",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "inflation_commodity": 18.44
+    },
+    "rarest_regime_pct": 18.44,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.25,
+    "max_overlap_with": "H02"
+  },
+  {
+    "hyp_id": "H08",
+    "category": "cross_asset_confirmation",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "recession": 7.12
+    },
+    "rarest_regime_pct": 7.12,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.333,
+    "max_overlap_with": "H06"
+  },
+  {
+    "hyp_id": "H09",
+    "category": "breadth_rotation",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "growth_risk_on": 19.93
+    },
+    "rarest_regime_pct": 19.93,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.667,
+    "max_overlap_with": "H20"
+  },
+  {
+    "hyp_id": "H10",
+    "category": "breadth_rotation",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "broadening_cyclical": 13.49
+    },
+    "rarest_regime_pct": 13.49,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.333,
+    "max_overlap_with": "H09"
+  },
+  {
+    "hyp_id": "H11",
+    "category": "breadth_rotation",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {},
+    "rarest_regime_pct": null,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.5,
+    "max_overlap_with": "H16"
+  },
+  {
+    "hyp_id": "H12",
+    "category": "credit_stress_proxy",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {},
+    "rarest_regime_pct": null,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.333,
+    "max_overlap_with": "H06"
+  },
+  {
+    "hyp_id": "H13",
+    "category": "credit_stress_proxy",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {},
+    "rarest_regime_pct": null,
+    "paid_data": false,
+    "pit_dependency": "labelled_non_pit_proxy",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.0,
+    "max_overlap_with": null
+  },
+  {
+    "hyp_id": "H14",
+    "category": "credit_stress_proxy",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "volatility_shock": 4.33
+    },
+    "rarest_regime_pct": 4.33,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.333,
+    "max_overlap_with": "H04"
+  },
+  {
+    "hyp_id": "H15",
+    "category": "volatility_compression_expansion",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "volatility_shock": 4.33
+    },
+    "rarest_regime_pct": 4.33,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 1.0,
+    "max_overlap_with": "H05"
+  },
+  {
+    "hyp_id": "H16",
+    "category": "volatility_compression_expansion",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "sideways_choppy": 1.67
+    },
+    "rarest_regime_pct": 1.67,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.5,
+    "max_overlap_with": "H11"
+  },
+  {
+    "hyp_id": "H17",
+    "category": "reflation_sequence",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "early_cycle_reflation": 3.53,
+      "inflation_commodity": 18.44
+    },
+    "rarest_regime_pct": 3.53,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.5,
+    "max_overlap_with": "H02"
+  },
+  {
+    "hyp_id": "H18",
+    "category": "reflation_sequence",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "early_cycle_reflation": 3.53
+    },
+    "rarest_regime_pct": 3.53,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.5,
+    "max_overlap_with": "H17"
+  },
+  {
+    "hyp_id": "H19",
+    "category": "crowding_bubble_precursor",
+    "feature_coverage": 1.0,
+    "missing_features": [],
+    "referenced_regime_freq_pct": {
+      "bubble_euphoria": 0.12,
+      "growth_risk_on": 19.93
+    },
+    "rarest_regime_pct": 0.12,
+    "paid_data": false,
+    "pit_dependency": "pit",
+    "lookahead_risk": "low",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.25,
+    "max_overlap_with": "H04"
+  },
+  {
+    "hyp_id": "H20",
+    "category": "crowding_bubble_precursor",
+    "feature_coverage": 0.667,
+    "missing_features": [
+      "skew_25d_spx"
+    ],
+    "referenced_regime_freq_pct": {
+      "bubble_euphoria": 0.12
+    },
+    "rarest_regime_pct": 0.12,
+    "paid_data": true,
+    "pit_dependency": "pit",
+    "lookahead_risk": "unknown_until_sourced",
+    "definition_stable": true,
+    "max_overlap_jaccard": 0.667,
+    "max_overlap_with": "H09"
+  }
+]

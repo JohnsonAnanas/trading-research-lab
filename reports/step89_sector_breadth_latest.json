@@ -1,0 +1,138 @@
+{
+  "step": "89",
+  "asof_date": "2026-06-08",
+  "n_feature_values": 16,
+  "sector_etfs": [
+    "XLK",
+    "XLY",
+    "XLC",
+    "XLF",
+    "XLI",
+    "XLE",
+    "XLP",
+    "XLU",
+    "XLV",
+    "XLRE",
+    "XLB"
+  ],
+  "feature_ids": [
+    "xlk_return_63d",
+    "xly_return_63d",
+    "xlc_return_63d",
+    "xlf_return_63d",
+    "xli_return_63d",
+    "xle_return_63d",
+    "xlp_return_63d",
+    "xlu_return_63d",
+    "xlv_return_63d",
+    "xlre_return_63d",
+    "xlb_return_63d",
+    "sector_dispersion_63d",
+    "sector_breadth_positive_63d",
+    "cyclical_vs_defensive_63d",
+    "tech_vs_market_63d",
+    "energy_commodity_confirmation"
+  ],
+  "latest": {
+    "xlk_return_63d": {
+      "value": 0.27252665,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "xly_return_63d": {
+      "value": 0.00366333,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "xlc_return_63d": {
+      "value": -0.05054976,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "xlf_return_63d": {
+      "value": 0.03363786,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "xli_return_63d": {
+      "value": 0.02464381,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "xle_return_63d": {
+      "value": 0.0192583,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "xlp_return_63d": {
+      "value": -0.02765807,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "xlu_return_63d": {
+      "value": -0.05248762,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "xlv_return_63d": {
+      "value": 0.00202807,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "xlre_return_63d": {
+      "value": 0.0413348,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "xlb_return_63d": {
+      "value": 0.01532521,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "sector_dispersion_63d": {
+      "value": 0.08377535,
+      "supporting": false,
+      "reference_date": "2026-06-08"
+    },
+    "sector_breadth_positive_63d": {
+      "value": 0.727273,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "cyclical_vs_defensive_63d": {
+      "value": 0.05469648,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "tech_vs_market_63d": {
+      "value": 0.18001643,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    },
+    "energy_commodity_confirmation": {
+      "value": 1.0,
+      "supporting": true,
+      "reference_date": "2026-06-08"
+    }
+  },
+  "cyclical": [
+    "XLK",
+    "XLY",
+    "XLC",
+    "XLF",
+    "XLI",
+    "XLE",
+    "XLB"
+  ],
+  "defensive": [
+    "XLP",
+    "XLU",
+    "XLV",
+    "XLRE"
+  ],
+  "is_trade_signal": false,
+  "uses_regime_classification": false,
+  "uses_strategy": false,
+  "uses_backtest": false,
+  "feature_artifact_path": "data\\lake\\features\\sector_breadth\\step89_sector_breadth.jsonl"
+}
